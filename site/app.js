@@ -1103,7 +1103,11 @@ function loadDialogBackdrop(url) {
   }
 }
 
-function openMovieDialog(movie, screenings, cinemaMap, updateRoute = true, upcoming = false) {
+function openMovieDialog(movie, cinemaMap, updateRoute = true, upcoming = false) {
+  const now = Date.now();
+  const screenings = state.program.screenings.filter((screening) => (
+    screening.movieId === movie.id && new Date(screening.startsAt).getTime() > now
+  ));
   if (updateRoute) {
     const url = movieDetailUrl(movie.id, window.location.href);
     if (url !== window.location.href) window.history.pushState(null, "", url);
@@ -1178,7 +1182,7 @@ function syncMovieRoute() {
   ));
   const cinemaMap = new Map(state.program.cinemas.map((cinema) => [cinema.id, cinema]));
   const upcoming = upcomingMovies.includes(movie);
-  openMovieDialog(movie, screenings, cinemaMap, false, upcoming);
+  openMovieDialog(movie, cinemaMap, false, upcoming);
   if (screenings.length === 0) {
     elements.dialogShowtimes.textContent = upcoming
       ? movie.releaseRegion === "worldwide"
@@ -1262,7 +1266,7 @@ function renderMovie(movie, screenings, cinemaMap, upcoming = false) {
   card.addEventListener("focus", () => preloadDialogBackdrop(movie.backdropUrl), { once: true });
   card.addEventListener("click", (event) => {
     if (event.target.closest("a, button")) return;
-    openMovieDialog(movie, screenings, cinemaMap, true, upcoming);
+    openMovieDialog(movie, cinemaMap, true, upcoming);
   });
   card.addEventListener("auxclick", (event) => {
     if (event.button !== 1 || event.target.closest("a, button")) return;
@@ -1273,7 +1277,7 @@ function renderMovie(movie, screenings, cinemaMap, upcoming = false) {
     if (event.target.closest("a, button")) return;
     if (event.key !== "Enter" && event.key !== " ") return;
     event.preventDefault();
-    openMovieDialog(movie, screenings, cinemaMap, true, upcoming);
+    openMovieDialog(movie, cinemaMap, true, upcoming);
   });
   return fragment;
 }
