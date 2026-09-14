@@ -1207,6 +1207,11 @@ function renderMovie(movie, screenings, cinemaMap, upcoming = false) {
   fragment.querySelector("h3").textContent = movie.title;
   fragment.querySelector(".movie-kicker").textContent = movie.genres?.slice(0, 2).join(" · ") || "Film";
   const meta = fragment.querySelector(".movie-meta");
+  const compactDetails = document.createElement("span");
+  compactDetails.className = "movie-compact-details";
+  compactDetails.textContent = [movie.releaseYear, movie.durationMinutes ? formatDuration(movie.durationMinutes) : null]
+    .filter(Boolean).join(" · ");
+  meta.append(compactDetails);
   const alternativeTitle = alternativeMovieTitle(movie);
   if (alternativeTitle) {
     const titleRow = document.createElement("span");
@@ -1229,7 +1234,10 @@ function renderMovie(movie, screenings, cinemaMap, upcoming = false) {
   } else {
     const nearestScreening = [...screenings].sort((a, b) => a.startsAt.localeCompare(b.startsAt))[0];
     const countLabel = `${screenings.length} ${screenings.length === 1 ? "predstavenie" : screenings.length < 5 ? "predstavenia" : "predstavení"}`;
-    screeningCount.textContent = `${countLabel} · ${nearestScreeningLabel(nearestScreening, cinemaMap)}`;
+    const total = document.createElement("span");
+    total.className = "screening-total";
+    total.textContent = `${countLabel} · `;
+    screeningCount.append(total, nearestScreeningLabel(nearestScreening, cinemaMap));
   }
 
   if (movie.posterUrl) {

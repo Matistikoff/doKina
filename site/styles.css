@@ -1603,6 +1603,10 @@ h2 {
 	white-space: nowrap;
 }
 
+.movie-compact-details {
+	display: none;
+}
+
 .movie-kicker,
 .movie-meta {
 	margin: 0;
@@ -2932,11 +2936,73 @@ footer p {
 	}
 
 	.movie-card {
-		grid-template-columns: 104px minmax(0, 1fr);
+		grid-template-columns: 96px minmax(0, 1fr);
+		min-height: 156px;
 	}
 
 	.movie-content {
-		padding: 14px;
+		gap: 8px;
+		padding: 10px 12px;
+	}
+
+	.movie-grid:not(.is-letterboxd) {
+		gap: 10px;
+	}
+
+	.movie-card .movie-original-title,
+	.movie-card .movie-details,
+	.movie-card .screening-total {
+		display: none;
+	}
+
+	.movie-compact-details {
+		display: block;
+		margin-top: 5px;
+	}
+
+	.movie-card .movie-kicker {
+		margin-bottom: 4px;
+		font-size: 0.6rem;
+		letter-spacing: 0.05em;
+	}
+
+	.movie-card h3 {
+		font-size: 1.05rem;
+		line-height: 1.2;
+	}
+
+	.movie-card .movie-meta {
+		font-size: 0.72rem;
+	}
+
+	.movie-card .favorite-button {
+		top: 2px;
+		right: 2px;
+		width: 40px;
+		height: 40px;
+	}
+
+	.movie-card .movie-copy {
+		padding-right: 28px;
+	}
+
+	.movie-card .movie-footer {
+		gap: 4px;
+	}
+
+	.movie-card .screening-count {
+		font-size: 0.7rem;
+		line-height: 1.35;
+	}
+
+	.movie-card .movie-ratings {
+		justify-content: flex-start;
+		gap: 10px;
+		margin-left: 0;
+	}
+
+	.movie-card .movie-rating {
+		min-height: 24px;
 	}
 
 	.showtime-group {
