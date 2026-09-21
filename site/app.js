@@ -20,6 +20,8 @@ import {
 import { limitedMovieCast } from "./movie-cast.js";
 import { alternativeMovieTitle } from "./movie-title.js";
 import { compareMoviesByRating } from "./ratings.js";
+import { countAvailableFavorites } from "./favorites.js";
+import { compareScreenings, dateKey, timeValue } from "./screening-time.js";
 
 const CULT_MOVIE_LATEST_YEAR = 2024;
 const RECENTLY_ADDED_DAYS = 7;
@@ -114,8 +116,8 @@ function saveFavoriteMovieIds() {
   }
 }
 
-function updateFavoritesFilter() {
-  const count = state.favoriteMovieIds.size;
+function updateFavoritesFilter(now = Date.now()) {
+  const count = countAvailableFavorites(state.program, state.favoriteMovieIds, now);
   elements.favoritesFilterButton.classList.toggle("is-active", state.showFavoritesOnly);
   elements.favoritesFilterButton.setAttribute("aria-pressed", String(state.showFavoritesOnly));
   elements.favoritesFilterButton.setAttribute(
@@ -123,6 +125,7 @@ function updateFavoritesFilter() {
     `${state.showFavoritesOnly ? "Zobrazené" : "Zobraziť"} obľúbené filmy (${count})`,
   );
   elements.favoritesFilterButton.querySelector(".favorites-filter-count").textContent = count;
+  return count;
 }
 
 function updateFavoriteButton(button, movie) {
@@ -339,9 +342,6 @@ function applyTheme(theme, persist = false) {
 applyTheme(document.documentElement.dataset.theme || "dark");
 setupPageScrollbar();
 setupSmoothWheelScrolling();
-
-const dateKey = (value) => value.slice(0, 10);
-const timeValue = (value) => value.slice(11, 16);
 
 function localToday() {
   return new Intl.DateTimeFormat("en-CA", {
@@ -880,7 +880,7 @@ function renderDialogMovieMeta(movie, screenings) {
 
 function renderShowtimes(movie, screenings, cinemaMap, root) {
   root.replaceChildren();
-  const byDate = groupByDate([...screenings].sort((a, b) => a.startsAt.localeCompare(b.startsAt)));
+  const byDate = groupByDate([...screenings].sort(compareScreenings));
 
   for (const [date, dateScreenings] of byDate) {
     const day = document.createElement("section");
@@ -1236,7 +1236,7 @@ function renderMovie(movie, screenings, cinemaMap, upcoming = false) {
     card.classList.add("is-upcoming");
     screeningCount.textContent = upcomingReleaseLabel(movie);
   } else {
-    const nearestScreening = [...screenings].sort((a, b) => a.startsAt.localeCompare(b.startsAt))[0];
+    const nearestScreening = [...screenings].sort(compareScreenings)[0];
     const countLabel = `${screenings.length} ${screenings.length === 1 ? "predstavenie" : screenings.length < 5 ? "predstavenia" : "predstavení"}`;
     const total = document.createElement("span");
     total.className = "screening-total";
@@ -1299,6 +1299,8 @@ function renderUpcomingMovies(cinemaMap) {
 }
 
 function renderProgram() {
+  const now = Date.now();
+  const availableFavoritesCount = updateFavoritesFilter(now);
   const movieMap = new Map(state.program.movies.map((movie) => [movie.id, movie]));
   const cinemaMap = new Map(state.program.cinemas.map((cinema) => [cinema.id, cinema]));
   if (state.sortBy === "upcoming") {
@@ -1314,7 +1316,6 @@ function renderProgram() {
   const czSkMovieIds = new Set(state.program.screenings
     .filter((screening) => isCzSkMovie(movieMap.get(screening.movieId), screening))
     .map((screening) => screening.movieId));
-  const now = Date.now();
   const recentlyAddedSince = Date.parse(state.program.generatedAt) - RECENTLY_ADDED_DAYS * 86_400_000;
   const visible = state.program.screenings.filter((screening) => {
     const date = dateKey(screening.startsAt);
@@ -1340,9 +1341,13 @@ function renderProgram() {
   if (visible.length === 0) {
     const emptyTitle = state.showFavoritesOnly && state.favoriteMovieIds.size === 0
       ? "Zatiaľ tu nemáš žiadny obľúbený film"
+      : state.showFavoritesOnly && availableFavoritesCount === 0
+        ? "Obľúbené filmy teraz nemajú žiadne predstavenia"
       : "Tomuto výberu nič nezodpovedá";
     const emptyCopy = state.showFavoritesOnly && state.favoriteMovieIds.size === 0
       ? "Klikni na srdiečko pri filme a nájdeš ho potom práve tu."
+      : state.showFavoritesOnly && availableFavoritesCount === 0
+        ? "Srdiečka zostávajú uložené. Keď sa filmy vrátia do programu, nájdeš ich tu znova."
       : "Skús dlhšie obdobie, iný žáner alebo zapni ďalšie kino.";
     elements.movieGrid.innerHTML = `
       <div class="empty-state">
@@ -1365,9 +1370,9 @@ function renderProgram() {
       if (state.sortBy === "shortest" || state.sortBy === "longest") {
         return compareMoviesByDuration(a.movie, b.movie, state.sortBy);
       }
-      const firstA = a.screenings.map((item) => item.startsAt).sort()[0];
-      const firstB = b.screenings.map((item) => item.startsAt).sort()[0];
-      return firstA.localeCompare(firstB) || a.movie.title.localeCompare(b.movie.title, "sk");
+      const firstA = Math.min(...a.screenings.map((item) => Date.parse(item.startsAt)));
+      const firstB = Math.min(...b.screenings.map((item) => Date.parse(item.startsAt)));
+      return firstA - firstB || a.movie.title.localeCompare(b.movie.title, "sk");
     })
     .map(({ movie, screenings }) => renderMovie(movie, screenings, cinemaMap));
 
