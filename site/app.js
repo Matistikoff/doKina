@@ -107,6 +107,18 @@ let datePicker = null;
 const dialogBackdropPreloads = new Map();
 let setPageWheelScrollingEnabled = () => {};
 let dialogBackdropLoadId = 0;
+const mobileDialogMedia = window.matchMedia("(max-width: 620px)");
+let dialogMovie = null;
+
+function dialogImageUrl(movie) {
+  return mobileDialogMedia.matches ? movie.posterUrl : movie.backdropUrl;
+}
+
+mobileDialogMedia.addEventListener("change", () => {
+  if (dialogMovie && elements.dialog.hasAttribute("open")) {
+    loadDialogBackdrop(dialogImageUrl(dialogMovie));
+  }
+});
 
 function saveFavoriteMovieIds() {
   try {
@@ -1112,7 +1124,8 @@ function openMovieDialog(movie, cinemaMap, updateRoute = true, upcoming = false)
     const url = movieDetailUrl(movie.id, window.location.href);
     if (url !== window.location.href) window.history.pushState(null, "", url);
   }
-  loadDialogBackdrop(movie.backdropUrl);
+  dialogMovie = movie;
+  loadDialogBackdrop(dialogImageUrl(movie));
   elements.dialogKicker.textContent = movie.genres?.slice(0, 2).join(" · ") || "Film";
   elements.dialogTitle.textContent = movie.title;
   renderDialogMovieMeta(movie, screenings);
@@ -1262,8 +1275,8 @@ function renderMovie(movie, screenings, cinemaMap, upcoming = false) {
   card.setAttribute("aria-label", upcoming
     ? `${movie.title} — zobraziť detail pripravovaného filmu`
     : `${movie.title} — zobraziť termíny premietania`);
-  card.addEventListener("pointerenter", () => preloadDialogBackdrop(movie.backdropUrl), { once: true });
-  card.addEventListener("focus", () => preloadDialogBackdrop(movie.backdropUrl), { once: true });
+  card.addEventListener("pointerenter", () => preloadDialogBackdrop(dialogImageUrl(movie)), { once: true });
+  card.addEventListener("focus", () => preloadDialogBackdrop(dialogImageUrl(movie)), { once: true });
   card.addEventListener("click", (event) => {
     if (event.target.closest("a, button")) return;
     openMovieDialog(movie, cinemaMap, true, upcoming);
