@@ -1664,8 +1664,8 @@
   },
   {
     "firstScreeningAt": "2026-09-05T15:30:00+02:00",
-    "id": "movie-rose",
-    "title": "ROSE",
+    "id": "movie-rose-2026",
+    "title": "Rose",
     "releaseYear": "2026",
     "originalTitle": "Rose",
     "imdbId": "tt25399154"
@@ -2064,8 +2064,8 @@
   },
   {
     "firstScreeningAt": "2026-09-24T17:30:00.000Z",
-    "id": "movie-v-srdci-divociny",
-    "title": "V srdci divočiny",
+    "id": "movie-v-srdci-divociny-2026",
+    "title": "V SRDCI DIVOČINY",
     "releaseYear": "2026",
     "originalTitle": "Heart of the Beast",
     "imdbId": "tt7526136",
