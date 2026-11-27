@@ -37,6 +37,63 @@ function languageInfo(value) {
   return result;
 }
 
+function structuredEvents($) {
+  const events = [];
+  const visit = (value) => {
+    if (Array.isArray(value)) return value.forEach(visit);
+    if (!value || typeof value !== "object") return;
+    const types = [].concat(value["@type"] || []);
+    if (types.some((type) => type === "Event" || type === "ScreeningEvent")) events.push(value);
+    if (value["@graph"]) visit(value["@graph"]);
+  };
+  $('script[type="application/ld+json"]').each((_, element) => {
+    visit(JSON.parse($(element).text()));
+  });
+  return events;
+}
+
+function parseStructuredProgramme($, events) {
+  const movies = new Map();
+  const screenings = new Map();
+  for (const event of events) {
+    const detailUrl = new URL(event.url, NOVA_CVERNOVKA_PROGRAM_URL).href;
+    const card = $("article").filter((_, element) => $(element).find("a[href]").toArray()
+      .some((link) => new URL($(link).attr("href"), NOVA_CVERNOVKA_PROGRAM_URL).href === detailUrl)).first();
+    const filmTag = card.find("span").toArray().some((element) =>
+      /^#(?:film|movie|kino)$/iu.test(collapseWhitespace($(element).text())));
+    if (!filmTag && ![].concat(event["@type"]).includes("ScreeningEvent")) continue;
+    if (event.eventStatus?.endsWith("EventCancelled")) continue;
+    if (!event.name || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/u.test(event.startDate || "")
+      || !Number.isFinite(Date.parse(event.startDate))) {
+      throw new Error("Nová Cvernovka film event is missing a valid title or start date");
+    }
+    const externalId = new URL(detailUrl).pathname.split("/").filter(Boolean).at(-1);
+    const title = filmTitle(event.name);
+    const year = releaseYear(event.name);
+    const id = movieId(title, year);
+    const offer = [].concat(event.offers || [])[0];
+    movies.set(id, {
+      id, source: "nova-cvernovka", externalId, title,
+      englishTitle: null, originalTitle: null, releaseYear: year,
+      durationMinutes: null, ageRating: null, genres: [],
+      posterUrl: typeof event.image === "string" ? new URL(event.image, detailUrl).href : null,
+      detailUrl,
+    });
+    // The new site has slug URLs instead of the old WordPress post IDs.
+    const screeningId = `nova-cvernovka-${externalId}`;
+    screenings.set(screeningId, {
+      id: screeningId, source: "nova-cvernovka", externalId, movieId: id,
+      cinemaId: "nova-cvernovka", startsAt: event.startDate,
+      auditorium: event.location?.name || null, format: [], languages: languageDetails(""),
+      price: offer?.price != null ? String(offer.price) : null,
+      soldOut: offer?.availability?.endsWith("SoldOut") || false,
+      availabilityRatio: null, detailUrl,
+      bookingUrl: offer?.url ? new URL(offer.url, detailUrl).href : null,
+    });
+  }
+  return { movies: [...movies.values()], screenings: [...screenings.values()] };
+}
+
 export function parseNovaCvernovkaEnglishTitles(html) {
   const $ = cheerio.load(html);
   const titles = new Map();
@@ -51,6 +108,8 @@ export function parseNovaCvernovkaEnglishTitles(html) {
 
 export function parseNovaCvernovka(html, options = {}) {
   const $ = cheerio.load(html);
+  const events = structuredEvents($);
+  if (events.length) return parseStructuredProgramme($, events);
   const englishTitles = options.englishTitles || new Map();
   const moviesById = new Map();
   const screenings = [];
@@ -119,10 +178,11 @@ export function parseNovaCvernovka(html, options = {}) {
 
 export function parseNovaCvernovkaDetails(html, detailUrl = NOVA_CVERNOVKA_PROGRAM_URL) {
   const $ = cheerio.load(html);
-  const content = collapseWhitespace($("article .entry-content").text());
+  const event = structuredEvents($)[0];
+  const content = collapseWhitespace($(event ? "main" : "article .entry-content").text());
   const durationMinutes = Number(content.match(/\b(\d{2,3})\s*min(?:út(?:a|y)?)?\b/iu)?.[1]) || null;
-  const bookingHref = $("article .entry-vstupne a[href]").first().attr("href");
-  const auditorium = collapseWhitespace($("article .event-places, article .event-place, article .entry-place").first().text()) || null;
+  const bookingHref = [].concat(event?.offers || [])[0]?.url || $("article .entry-vstupne a[href]").first().attr("href");
+  const auditorium = event?.location?.name || collapseWhitespace($("article .event-places, article .event-place, article .entry-place").first().text()) || null;
   return {
     releaseYear: releaseYear(content),
     durationMinutes,
@@ -169,8 +229,8 @@ export async function fetchNovaCvernovka() {
       return details ? {
         ...screening,
         languages: details.languages,
-        bookingUrl: details.bookingUrl,
-        auditorium: details.auditorium,
+        bookingUrl: details.bookingUrl || screening.bookingUrl,
+        auditorium: details.auditorium || screening.auditorium,
       } : screening;
     }),
   };

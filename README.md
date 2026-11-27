@@ -11,7 +11,7 @@ Frontend je čisté HTML, CSS a JavaScript. Node.js sa používa iba na získani
 - **Kino Mladosť:** HTML programová tabuľka systému Cinemaware.
 - **Kino Lúky:** verejný zoznam filmových podujatí Kultúrnych zariadení Petržalky.
 - **Edison Filmhub Bratislava:** slovenský HTML program a oficiálna anglická lokalizácia, z ktorej sa dopĺňajú anglické názvy; filmové metadáta sa čítajú zo schema.org dát na detailoch filmov.
-- **Nová Cvernovka:** verejný zoznam podujatí filtrovaný na filmy a ich detailové stránky; anglický názov sa doplní, keď ho oficiálna anglická lokalizácia naozaj poskytuje.
+- **Nová Cvernovka:** schema.org udalosti z nového webu spárované s filmovými štítkami na kartách a ich detailové stránky. Program bez filmov je platný prázdny výsledok. Parser podporuje aj pôvodné HTML a jeho anglickú lokalizáciu.
 - **A4 – Kino inak:** slovenský program a detaily podujatí; anglické názvy sa párujú s oficiálnou anglickou lokalizáciou pomocou spoločného odkazu na vstupenky a termínu projekcie.
 
 Scraper pristupuje iba k verejným programovým stránkam, používa časové limity a obmedzený počet opakovaní. Zlyhanie jedného zdroja sa zaznamená do `program.json` a neblokuje aktualizáciu ostatných kín; ak zlyhajú všetky zdroje, starý program zostane zachovaný.
@@ -41,6 +41,11 @@ Web bude dostupný na `http://127.0.0.1:4173`.
 ## Automatické obnovenie
 
 Workflow `.github/workflows/refresh-and-deploy.yml` beží po každom pushi do vetvy `main`, raz denne o 04:17 UTC a dá sa spustiť aj ručne. Najskôr vykoná testy, potom získanie programu, zostavenie a nasadenie.
+
+GitHub vypína plánované workflow verejných repozitárov po 60 dňoch bez aktivity.
+Samostatný job preto po 40 dňoch bez commitu aktualizuje `.github/schedule-heartbeat.txt`.
+Iba tento job má oprávnenie zapisovať do repozitára; zlyhanie jeho zápisu neblokuje
+obnovu programu. Commit vytvorený cez `GITHUB_TOKEN` nespustí ďalší workflow.
 
 V GitHub repozitári treba nastaviť Actions secret `DOKINACLOUDFLARE`
 s API tokenom pre nasadenie. Cloudflare account ID je nesenzitívna hodnota

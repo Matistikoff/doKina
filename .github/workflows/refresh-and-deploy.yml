@@ -15,6 +15,30 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  keep-schedule-active:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      # Scheduled runs do not count as repository activity. Record a heartbeat
+      # before GitHub's 60-day inactivity cutoff, without daily empty commits.
+      - name: Record scheduler heartbeat after 40 days without commits
+        run: |
+          last_commit=$(git log -1 --format=%ct)
+          now=$(date +%s)
+          if [ "$((now - last_commit))" -lt 3456000 ]; then
+            exit 0
+          fi
+          date -u +%FT%TZ > .github/schedule-heartbeat.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/schedule-heartbeat.txt
+          git commit -m "Keep programme refresh schedule active"
+          git push origin HEAD:main
+
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 15
