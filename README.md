@@ -44,7 +44,7 @@ Workflow `.github/workflows/refresh-and-deploy.yml` beží po každom pushi do v
 
 GitHub vypína plánované workflow verejných repozitárov po 60 dňoch bez aktivity.
 Samostatný job preto po 40 dňoch bez commitu aktualizuje `.github/schedule-heartbeat.txt`.
-Iba tento job má oprávnenie zapisovať do repozitára; zlyhanie jeho zápisu neblokuje
+Job pre heartbeat aj obnovu histórie majú oprávnenie zapisovať do repozitára; zlyhanie jeho zápisu neblokuje
 obnovu programu. Commit vytvorený cez `GITHUB_TOKEN` nespustí ďalší workflow.
 
 V GitHub repozitári treba nastaviť Actions secret `DOKINACLOUDFLARE`
@@ -140,3 +140,13 @@ Automatický refresh ukladá report zostávajúcich kandidátov do
 ## Údržba parserov
 
 Ak zdroj zmení formát, najprv ulož anonymizovanú reprezentatívnu odpoveď do `tests/fixtures/`, uprav čistú parser funkciu a až potom aktualizuj sieťovú časť. Testy zámerne nepoužívajú živé weby, aby boli spoľahlivé.
+
+## História premietaní
+
+Voľba „História“ zobrazuje abecedný textový zoznam filmov z doteraz zachytených
+programov, ktorých prvý známy termín už uplynul. Zoznam začína dostupnými
+uloženými programami zo septembra 2026; nejde o úplný archív všetkých kín.
+`site/history.json` uchováva identity filmov a prvý termín, bez obrázkov.
+Scraper ho dopĺňa a poskytuje ako `historyMovies` v programe; po úspešnom
+nasadení workflow uloží zmeny do Gitu, takže história nezávisí od životnosti cache.
+Budúce termíny sú uložené, ale v histórii sa zobrazia až po svojom začiatku.

@@ -23,6 +23,8 @@ import { compareMoviesByRating } from "./ratings.js";
 import { countAvailableFavorites } from "./favorites.js";
 import { compareScreenings, dateKey, timeValue } from "./screening-time.js";
 
+import { pastMovies } from "./history.js";
+
 const CULT_MOVIE_LATEST_YEAR = 2024;
 const RECENTLY_ADDED_DAYS = 7;
 const FAVORITES_STORAGE_KEY = "dokina-favorite-movies";
@@ -1311,7 +1313,37 @@ function renderUpcomingMovies(cinemaMap) {
   elements.movieGrid.setAttribute("aria-busy", "false");
 }
 
+function renderHistory() {
+  const movies = pastMovies(state.program.historyMovies || []);
+  elements.selectedPeriodLabel.textContent = "Už sa premietalo";
+  elements.programHeading.textContent = "História";
+  elements.resultCount.textContent = `${movies.length} ${movies.length === 1 ? "film" : movies.length < 5 ? "filmy" : "filmov"}`;
+  const list = document.createElement("ul");
+  list.className = "history-list";
+  for (const movie of movies) {
+    const item = document.createElement("li");
+    item.textContent = movie.title;
+    list.append(item);
+  }
+  if (!movies.length) {
+    const empty = document.createElement("p");
+    empty.textContent = "Zatiaľ tu nie sú žiadne minulé premietania.";
+    elements.movieGrid.replaceChildren(empty);
+  } else elements.movieGrid.replaceChildren(list);
+  elements.movieGrid.setAttribute("aria-busy", "false");
+}
+
 function renderProgram() {
+  const history = state.sortBy === "history";
+  elements.movieGrid.classList.toggle("is-history", history);
+  elements.letterboxdToggle.hidden = history;
+  document.querySelector(".program-description").textContent = history
+    ? "Filmy z doteraz zachytených programov kín, zoradené podľa abecedy."
+    : "Aktuálny program kín v Bratislave na jednom mieste.";
+  if (history) {
+    renderHistory();
+    return;
+  }
   const now = Date.now();
   const availableFavoritesCount = updateFavoritesFilter(now);
   const movieMap = new Map(state.program.movies.map((movie) => [movie.id, movie]));
@@ -1444,7 +1476,7 @@ function registerProgramTool() {
           genre: { type: "string", enum: ["all", ...availableGenres], description: "Vybraný žáner alebo all." },
           genres: { type: "array", items: { type: "string", enum: [...availableGenres] }, description: "Vybrané žánre; prázdny zoznam zobrazí všetky. Má prednosť pred genre." },
           genreMatch: { type: "string", enum: ["any", "all"], description: "any vyžaduje aspoň jeden vybraný žáner, all všetky vybrané žánre." },
-          sortBy: { type: "string", enum: ["rating", "mustWatch", "oscars", "czSk", "nonEnglish", "shortest", "longest", "cult", "added", "soonest", "upcoming"], description: "rating zoradí podľa hodnotenia zo zdroja s väčším počtom hlasov; mustWatch zobrazí iba filmy s IMDb hodnotením aspoň 8; oscars zobrazí iba víťazov Oscara zoradených podľa hodnotenia; czSk zobrazí české, slovenské a československé filmy; nonEnglish zobrazí filmy, ktorých pôvodný jazyk nie je angličtina; shortest a longest zoradia podľa dĺžky; cult zobrazí filmy do roku 2024; added filmy prvýkrát zachytené za posledných 7 dní a upcoming pripravované premiéry." }
+          sortBy: { type: "string", enum: ["rating", "mustWatch", "oscars", "czSk", "nonEnglish", "shortest", "longest", "cult", "added", "soonest", "upcoming", "history"], description: "rating zoradí podľa hodnotenia zo zdroja s väčším počtom hlasov; mustWatch zobrazí iba filmy s IMDb hodnotením aspoň 8; oscars zobrazí iba víťazov Oscara zoradených podľa hodnotenia; czSk zobrazí české, slovenské a československé filmy; nonEnglish zobrazí filmy, ktorých pôvodný jazyk nie je angličtina; shortest a longest zoradia podľa dĺžky; cult zobrazí filmy do roku 2024; added filmy prvýkrát zachytené za posledných 7 dní upcoming pripravované premiéry a history textovú históriu premietaných filmov." }
         },
         additionalProperties: false
       },

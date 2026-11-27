@@ -13,6 +13,14 @@ export function validateProgram(program) {
   if (program?.upcomingMovies != null && !Array.isArray(program.upcomingMovies)) errors.push("upcomingMovies must be an array");
   if (!Array.isArray(program?.screenings)) errors.push("screenings must be an array");
 
+  if (program?.historyMovies != null && !Array.isArray(program.historyMovies)) errors.push("historyMovies must be an array");
+  for (const movie of Array.isArray(program?.historyMovies) ? program.historyMovies : []) {
+    if (!isString(movie.id) || !isString(movie.title)
+      || !isString(movie.firstScreeningAt) || Number.isNaN(Date.parse(movie.firstScreeningAt))) {
+      errors.push("each history movie needs an id, title and valid firstScreeningAt");
+    }
+  }
+
   const cinemaIds = new Set((program?.cinemas || []).map((item) => item.id));
   const movieIds = new Set(movies.map((item) => item.id));
   const screeningIds = new Set();

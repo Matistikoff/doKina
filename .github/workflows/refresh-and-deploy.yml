@@ -40,6 +40,8 @@ jobs:
           git push origin HEAD:main
 
   refresh:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -104,3 +106,16 @@ jobs:
           apiToken: ${{ secrets.DOKINACLOUDFLARE }}
           accountId: 90818bca137fa0127be7a6560712fe3b
           command: deploy
+
+      - name: Preserve screening history in the repository
+        run: |
+          git add site/history.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update screening history"
+          git restore site/program.json
+          git pull --rebase origin main
+          git push origin HEAD:main

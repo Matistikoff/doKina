@@ -21,6 +21,8 @@ import { ratingAudit } from "./rating-audit.mjs";
 import { deduplicateMovies } from "./deduplicate.mjs";
 import { applyMovieHistory, readMovieHistory, writeMovieHistory } from "./movie-history.mjs";
 
+import { updateScreeningHistory } from "./screening-history.mjs";
+
 function prefer(current, incoming) {
   if (!current) return incoming;
   const result = { ...current };
@@ -143,6 +145,9 @@ async function main() {
     history: movieHistory,
   });
   program.movies = tracked.movies;
+  const screeningHistoryPath = new URL("../site/history.json", import.meta.url);
+  const screeningHistory = JSON.parse(await readFile(screeningHistoryPath, "utf8"));
+  program.historyMovies = updateScreeningHistory(screeningHistory, [previousProgram, program]);
   program = validateProgram(program);
   await mkdir(".cache", { recursive: true });
   await writeFile(".cache/rating-audit.json", `${JSON.stringify(ratingAudit(program.movies, ratingDiagnostics), null, 2)}\n`, "utf8");
@@ -150,6 +155,7 @@ async function main() {
   const temporary = `${output}.tmp`;
   await mkdir(dirname(output), { recursive: true });
   await writeMovieHistory(movieHistoryPath, tracked.history);
+  await writeFile(screeningHistoryPath, `${JSON.stringify(program.historyMovies, null, 2)}\n`, "utf8");
   await writeFile(temporary, `${JSON.stringify(program, null, 2)}\n`, "utf8");
   await rename(temporary, output);
   console.log(`Wrote ${program.screenings.length} screenings, ${program.movies.length} films and ${program.upcomingMovies.length} upcoming films to ${output}`);

@@ -3129,3 +3129,25 @@ footer p {
 	scrollbar-width: auto;
 	scrollbar-color: auto;
 }
+
+/* History stays a plain text list in both card display modes and on mobile. */
+.movie-grid.is-history {
+	display: block;
+}
+
+.history-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	font-size: 1rem;
+	line-height: 1.8;
+}
+
+.history-list li {
+	padding: 0.15rem 0;
+	overflow-wrap: anywhere;
+}
+
+#letterboxd-toggle[hidden] {
+	display: none;
+}
