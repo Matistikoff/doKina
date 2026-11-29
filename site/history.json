@@ -335,15 +335,6 @@
     "tmdbId": 1733409
   },
   {
-    "firstScreeningAt": "2026-11-24T18:30:00+01:00",
-    "id": "movie-domaca-uroda-dva-srsne-2026",
-    "title": "Domáca úroda: DVA SRŠNE",
-    "releaseYear": "2026",
-    "originalTitle": "Dva sršne",
-    "imdbId": "tt43573614",
-    "tmdbId": 1706456
-  },
-  {
     "firstScreeningAt": "2026-09-04T16:00:00+02:00",
     "id": "movie-domaca-uroda-kavej-2-2026",
     "title": "Domáca úroda: KAVEJ 2",
@@ -441,6 +432,15 @@
     "title": "Dunaj",
     "releaseYear": "1982",
     "originalTitle": "Dunaj"
+  },
+  {
+    "firstScreeningAt": "2026-11-24T18:30:00+01:00",
+    "id": "movie-dva-srsne-2026",
+    "title": "Dva sršne",
+    "releaseYear": "2026",
+    "originalTitle": "Dva sršne",
+    "imdbId": "tt43573614",
+    "tmdbId": 1706456
   },
   {
     "firstScreeningAt": "2026-11-20T21:00:00+01:00",
@@ -601,8 +601,8 @@
   },
   {
     "firstScreeningAt": "2026-11-27T16:00:00.000Z",
-    "id": "movie-hexe-kralovstvo-magie-2026",
-    "title": "HEXE: KRÁĽOVSTVO MÁGIE",
+    "id": "movie-hexe-kralovstvo-magie",
+    "title": "Hexe: Kráľovstvo mágie",
     "releaseYear": "2026",
     "originalTitle": "Hexed",
     "imdbId": "tt38077943",
@@ -858,6 +858,11 @@
     "originalTitle": "Láska"
   },
   {
+    "firstScreeningAt": "2026-12-20T17:30:00.000Z",
+    "id": "movie-laska-nebeska",
+    "title": "Láska nebeská"
+  },
+  {
     "firstScreeningAt": "2026-09-07T13:30:00+02:00",
     "id": "movie-laska-to-nebola",
     "title": "LÁSKA TO NEBOLA",
@@ -905,9 +910,15 @@
     "tmdbId": 1302904
   },
   {
+    "firstScreeningAt": "2026-12-05T15:00:00+01:00",
+    "id": "movie-mala-amelia-2025",
+    "title": "MALÁ AMÉLIA",
+    "releaseYear": "2025"
+  },
+  {
     "firstScreeningAt": "2026-11-22T13:30:00.000Z",
-    "id": "movie-mala-amelia-predfilm-en-ten-tyky",
-    "title": "MALÁ AMÉLIA + predfilm: EN, TEN, TÝKY!",
+    "id": "movie-mala-amelia-predfilm-en-ten-tiky-premiera-2025",
+    "title": "Malá Amélia + predfilm En ten tiky! | premiéra",
     "releaseYear": "2025",
     "originalTitle": "Amélie et la métaphysique des tubes",
     "imdbId": "tt29313285",
@@ -1254,6 +1265,11 @@
     "title": "NT Live: Piaty krok"
   },
   {
+    "firstScreeningAt": "2026-12-18T18:15:00.000Z",
+    "id": "movie-nt-live-potvora",
+    "title": "NT Live: Potvora"
+  },
+  {
     "firstScreeningAt": "2026-09-11T17:00:00+02:00",
     "id": "movie-oasis-don-t-look-back-in-anger",
     "title": "Oasis: Don’t Look Back in Anger",
@@ -1355,6 +1371,11 @@
     "originalTitle": "Papierové hlavy",
     "imdbId": "tt0165909",
     "tmdbId": 271673
+  },
+  {
+    "firstScreeningAt": "2026-12-17T18:30:00.000Z",
+    "id": "movie-papierovy-tiger",
+    "title": "Papierový tiger"
   },
   {
     "firstScreeningAt": "2026-09-06T20:30:00+02:00",
