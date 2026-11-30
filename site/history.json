@@ -139,8 +139,8 @@
   },
   {
     "firstScreeningAt": "2026-12-03T19:05:00+01:00",
-    "id": "movie-behemot",
-    "title": "BEHEMOT!",
+    "id": "movie-behemot-2026",
+    "title": "Behemot!",
     "releaseYear": "2026",
     "originalTitle": "Behemoth!",
     "imdbId": "tt36415529",
@@ -301,7 +301,7 @@
   {
     "firstScreeningAt": "2026-11-20T15:10:00+01:00",
     "id": "movie-divoky-kon-devat",
-    "title": "DIVOKÝ KÔŇ DEVÄŤ",
+    "title": "Divoký kôň deväť",
     "releaseYear": "2026",
     "originalTitle": "Wild Horse Nine",
     "imdbId": "tt15799564",
@@ -418,6 +418,22 @@
     "originalTitle": "Dukla"
   },
   {
+    "firstScreeningAt": "2026-12-05T17:00:00+01:00",
+    "id": "movie-duna-2020",
+    "title": "Duna",
+    "releaseYear": "2020",
+    "originalTitle": "Dune"
+  },
+  {
+    "firstScreeningAt": "2026-12-06T17:00:00+01:00",
+    "id": "movie-duna-cast-druha-2024",
+    "title": "Duna: Časť druhá",
+    "releaseYear": "2024",
+    "originalTitle": "Dune: Part two",
+    "imdbId": "tt15239678",
+    "tmdbId": 693134
+  },
+  {
     "firstScreeningAt": "2026-12-15T18:30:00.000Z",
     "id": "movie-duna-cast-tretia-2026",
     "title": "DUNA: ČASŤ TRETIA",
@@ -467,15 +483,6 @@
     "originalTitle": "I, Claude Monet",
     "imdbId": "tt6233946",
     "tmdbId": 443822
-  },
-  {
-    "firstScreeningAt": "2026-11-28T16:30:00.000Z",
-    "id": "movie-eos-james-mcneill-whistler",
-    "title": "EOS: James McNeill Whistler",
-    "releaseYear": "2026",
-    "originalTitle": "James McNeill Whistler",
-    "imdbId": "tt43720527",
-    "tmdbId": 1739735
   },
   {
     "firstScreeningAt": "2026-12-15T18:00:00+01:00",
@@ -532,7 +539,7 @@
   },
   {
     "firstScreeningAt": "2026-11-22T17:15:00.000Z",
-    "id": "movie-fjord",
+    "id": "movie-fjord-2026",
     "title": "Fjord",
     "releaseYear": "2026",
     "originalTitle": "Fjord",
@@ -683,12 +690,21 @@
   },
   {
     "firstScreeningAt": "2026-11-20T16:35:00+01:00",
-    "id": "movie-ja-rocky-2026",
-    "title": "Ja, Rocky",
+    "id": "movie-ja-rocky",
+    "title": "JA, ROCKY",
     "releaseYear": "2026",
     "originalTitle": "I Play Rocky",
     "imdbId": "tt11995650",
     "tmdbId": 1286656
+  },
+  {
+    "firstScreeningAt": "2026-11-28T16:30:00.000Z",
+    "id": "movie-james-mcneill-whistler-pribehy-umenia-2026",
+    "title": "James McNeill Whistler | Príbehy umenia",
+    "releaseYear": "2026",
+    "originalTitle": "James McNeill Whistler",
+    "imdbId": "tt43720527",
+    "tmdbId": 1739735
   },
   {
     "firstScreeningAt": "2026-11-21T13:30:00+01:00",
@@ -1019,8 +1035,8 @@
   },
   {
     "firstScreeningAt": "2026-09-17T19:00:00+02:00",
-    "id": "movie-milovnik-nie-bojovnik-2026",
-    "title": "Milovník, nie bojovník",
+    "id": "movie-milovnik-nie-bojovnik",
+    "title": "MILOVNÍK, NIE BOJOVNÍK",
     "releaseYear": "2026",
     "originalTitle": "Milovník, nie bojovník",
     "imdbId": "tt43329650",
@@ -1563,6 +1579,15 @@
     "firstScreeningAt": "2026-12-09T15:30:00.000Z",
     "id": "movie-pribehy-zo-zememori",
     "title": "Príbehy zo Zememorí"
+  },
+  {
+    "firstScreeningAt": "2026-12-03T20:40:00+01:00",
+    "id": "movie-primetime-2026",
+    "title": "Primetime",
+    "releaseYear": "2026",
+    "originalTitle": "Primetime",
+    "imdbId": "tt34206385",
+    "tmdbId": 1375441
   },
   {
     "firstScreeningAt": "2026-09-06T20:20:00+02:00",
