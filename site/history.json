@@ -25,6 +25,15 @@
     "originalTitle": "6 gramů"
   },
   {
+    "firstScreeningAt": "2026-12-09T18:20:00+01:00",
+    "id": "movie-a-pobezim-az-na-kraj-sveta-vyrocia-80-dusan-mitana-1979",
+    "title": "A pobežím až na kraj sveta | Výročia 80: Dušan Mitana",
+    "releaseYear": "1979",
+    "originalTitle": "A pobežím až na kraj sveta",
+    "imdbId": "tt0078729",
+    "tmdbId": 47899
+  },
+  {
     "firstScreeningAt": "2026-09-08T20:00:00+02:00",
     "id": "movie-aftersun-2022",
     "title": "Aftersun",
@@ -92,7 +101,7 @@
   {
     "firstScreeningAt": "2026-11-28T14:30:00.000Z",
     "id": "movie-asterix-a-obelix-kralovstvo-nubie",
-    "title": "Asterix a Obelix: Kráľovstvo Núbie",
+    "title": "ASTERIX A OBELIX: KRÁĽOVSTVO NÚBIE",
     "releaseYear": "2026",
     "originalTitle": "Astérix et le Royaume de Nubie",
     "imdbId": "tt32243339",
@@ -201,8 +210,8 @@
   },
   {
     "firstScreeningAt": "2026-12-04T19:00:00.000Z",
-    "id": "movie-bulvar-2026",
-    "title": "BULVÁR",
+    "id": "movie-bulvar",
+    "title": "Bulvár",
     "releaseYear": "2026",
     "originalTitle": "Ink"
   },
@@ -216,11 +225,25 @@
     "tmdbId": 20537
   },
   {
+    "firstScreeningAt": "2026-12-11T18:20:00+01:00",
+    "id": "movie-cena-zlata-1988",
+    "title": "Cena zlata",
+    "releaseYear": "1988",
+    "originalTitle": "Eldorádó"
+  },
+  {
     "firstScreeningAt": "2026-09-19T18:40:00+02:00",
     "id": "movie-centrum-periferii",
     "title": "CENTRUM PERIFÉRIÍ",
     "releaseYear": "2026",
     "originalTitle": "Centrum periférií"
+  },
+  {
+    "firstScreeningAt": "2026-12-01T19:00:00+01:00",
+    "id": "movie-ceny-asfs-2026-2026",
+    "title": "Ceny ASFS 2026",
+    "releaseYear": "2026",
+    "originalTitle": "Ceny ASFS 2026"
   },
   {
     "firstScreeningAt": "2026-11-20T20:20:00+01:00",
@@ -301,7 +324,7 @@
   {
     "firstScreeningAt": "2026-11-20T15:10:00+01:00",
     "id": "movie-divoky-kon-devat",
-    "title": "Divoký kôň deväť",
+    "title": "DIVOKÝ KÔŇ DEVÄŤ",
     "releaseYear": "2026",
     "originalTitle": "Wild Horse Nine",
     "imdbId": "tt15799564",
@@ -374,8 +397,10 @@
   },
   {
     "firstScreeningAt": "2026-11-29T18:00:00.000Z",
-    "id": "movie-dovzenko-prvy-pohlad",
-    "title": "Dovženko. Prvý pohľad"
+    "id": "movie-dovzenko-prvy-pohlad-2025",
+    "title": "Dovženko: Prvý pohľad",
+    "releaseYear": "2025",
+    "originalTitle": "Довженко. Перший погляд"
   },
   {
     "firstScreeningAt": "2026-11-22T20:20:00+01:00",
@@ -411,6 +436,15 @@
     "originalTitle": "Dřevorubec"
   },
   {
+    "firstScreeningAt": "2026-12-17T18:20:00+01:00",
+    "id": "movie-duel-vyrocia-80-steven-spielberg-1971",
+    "title": "Duel | Výročia 80: Steven Spielberg",
+    "releaseYear": "1971",
+    "originalTitle": "Duel",
+    "imdbId": "tt0067023",
+    "tmdbId": 839
+  },
+  {
     "firstScreeningAt": "2026-11-21T20:30:00+01:00",
     "id": "movie-dukla-ffi-2026-2025",
     "title": "Dukla | FFi 2026",
@@ -436,7 +470,7 @@
   {
     "firstScreeningAt": "2026-12-15T18:30:00.000Z",
     "id": "movie-duna-cast-tretia-2026",
-    "title": "DUNA: ČASŤ TRETIA",
+    "title": "Duna: Časť tretia",
     "releaseYear": "2026",
     "originalTitle": "Dune: Part Three",
     "imdbId": "tt31378509",
@@ -755,6 +789,13 @@
     "originalTitle": "Kino Debut 2026"
   },
   {
+    "firstScreeningAt": "2026-12-18T18:20:00+01:00",
+    "id": "movie-kino-raj-1988",
+    "title": "Kino Raj",
+    "releaseYear": "1988",
+    "originalTitle": "Cinema Paradiso"
+  },
+  {
     "firstScreeningAt": "2026-12-09T20:00:00+01:00",
     "id": "movie-kmen-obnovena-premiera-tyzden-ukrajinskeho-filmu-2026-2014",
     "title": "Kmeň | obnovená premiéra | Týždeň ukrajinského filmu 2026",
@@ -788,6 +829,13 @@
     "releaseYear": "1976",
     "originalTitle": "Koncert pre pozostalých",
     "imdbId": "tt0175821"
+  },
+  {
+    "firstScreeningAt": "2026-12-04T18:20:00+01:00",
+    "id": "movie-krajina-v-hmle-1988",
+    "title": "Krajina v hmle",
+    "releaseYear": "1988",
+    "originalTitle": "Topio stin omichli"
   },
   {
     "firstScreeningAt": "2026-09-11T18:20:00+02:00",
@@ -887,6 +935,22 @@
     "imdbId": "tt13032926"
   },
   {
+    "firstScreeningAt": "2026-12-15T18:20:00+01:00",
+    "id": "movie-lasky-jedne-plavovlasky-vyrocia-80-hana-brejchova-1965",
+    "title": "Lásky jedné plavovlásky | Výročia 80: Hana Brejchová",
+    "releaseYear": "1965",
+    "originalTitle": "Lásky jedné plavovlásky",
+    "imdbId": "tt0059415",
+    "tmdbId": 39387
+  },
+  {
+    "firstScreeningAt": "2026-12-13T16:00:00+01:00",
+    "id": "movie-leonardo-najslavnejsie-diela-pribehy-umenia-2019",
+    "title": "Leonardo: Najslávnejšie diela | Príbehy umenia",
+    "releaseYear": "2019",
+    "originalTitle": "Leonardo: Works"
+  },
+  {
     "firstScreeningAt": "2026-09-05T18:10:00+02:00",
     "id": "movie-letny-koncert-andre-rieu-2026-viva-maastricht-2026",
     "title": "Letný koncert André Rieu 2026: Viva Maastricht!",
@@ -933,8 +997,8 @@
   },
   {
     "firstScreeningAt": "2026-11-22T13:30:00.000Z",
-    "id": "movie-mala-amelia-predfilm-en-ten-tiky-premiera-2025",
-    "title": "Malá Amélia + predfilm En ten tiky! | premiéra",
+    "id": "movie-mala-amelia-predfilm-en-ten-tiky-2025",
+    "title": "Malá Amélia + predfilm En ten tiky!",
     "releaseYear": "2025",
     "originalTitle": "Amélie et la métaphysique des tubes",
     "imdbId": "tt29313285",
@@ -1295,6 +1359,15 @@
     "tmdbId": 1447853
   },
   {
+    "firstScreeningAt": "2026-12-16T18:20:00+01:00",
+    "id": "movie-obchod-na-korze-zlaty-fond-ceskoslovenskej-kinematografie-1965",
+    "title": "Obchod na korze | Zlatý fond československej kinematografie",
+    "releaseYear": "1965",
+    "originalTitle": "Obchod na korze",
+    "imdbId": "tt0059527",
+    "tmdbId": 25905
+  },
+  {
     "firstScreeningAt": "2026-11-27T18:00:00+01:00",
     "id": "movie-obycajny-pribeh-mittelcinemafest-2026-2026",
     "title": "Obyčajný príbeh | MittelCinemaFest 2026",
@@ -1413,8 +1486,8 @@
   },
   {
     "firstScreeningAt": "2026-11-21T13:40:00+01:00",
-    "id": "movie-pat-a-mat-spat-na-vidieku",
-    "title": "PAT A MAT: SPÄŤ NA VIDIEKU",
+    "id": "movie-pat-a-mat-spat-na-vidieku-inkluzivne-kino-pre-deti-2026",
+    "title": "Pat a Mat: Späť na vidieku | Inkluzívne kino pre deti",
     "releaseYear": "2026",
     "originalTitle": "Pat a Mat: Zpátky na venkově",
     "imdbId": "tt49237014",
@@ -1567,9 +1640,9 @@
     "imdbId": "tt35683790"
   },
   {
-    "firstScreeningAt": "2026-12-08T20:00:00+01:00",
+    "firstScreeningAt": "2026-12-05T20:10:00+01:00",
     "id": "movie-pribehy-noci-2026",
-    "title": "PRÍBEHY NOCI",
+    "title": "Príbehy noci",
     "releaseYear": "2026",
     "originalTitle": "Histoires de la nuit",
     "imdbId": "tt30495381",
@@ -1673,6 +1746,15 @@
     "originalTitle": "Queen Budapest"
   },
   {
+    "firstScreeningAt": "2026-12-20T16:00:00+01:00",
+    "id": "movie-raffael-odhaleny-pribehy-umenia-2020",
+    "title": "Raffael odhalený | Príbehy umenia",
+    "releaseYear": "2020",
+    "originalTitle": "Raphael Revealed",
+    "imdbId": "tt13408634",
+    "tmdbId": 871434
+  },
+  {
     "firstScreeningAt": "2026-09-20T19:00:00+02:00",
     "id": "movie-resident-evil-2026",
     "title": "RESIDENT EVIL",
@@ -1759,6 +1841,15 @@
     "releaseYear": "1973",
     "originalTitle": "Rotfuchs",
     "imdbId": "tt0124100"
+  },
+  {
+    "firstScreeningAt": "2026-12-03T18:20:00+01:00",
+    "id": "movie-sagarmatha-vyrocia-80-jan-piroh-1988",
+    "title": "Sagarmatha | Výročia 80: Jan Piroh",
+    "releaseYear": "1988",
+    "originalTitle": "Sagarmatha",
+    "imdbId": "tt0096023",
+    "tmdbId": 1100963
   },
   {
     "firstScreeningAt": "2026-09-26T19:00:00+02:00",
@@ -1984,11 +2075,11 @@
     "originalTitle": "Тиха повінь"
   },
   {
-    "firstScreeningAt": "2026-12-06T19:00:00+01:00",
-    "id": "movie-ticha-priatelka",
+    "firstScreeningAt": "2026-12-05T19:40:00+01:00",
+    "id": "movie-ticha-priatelka-2025",
     "title": "Tichá priateľka",
     "releaseYear": "2025",
-    "originalTitle": "Silent Friend",
+    "originalTitle": "Stille Freundin",
     "imdbId": "tt27811632",
     "tmdbId": 1168719
   },
@@ -2048,8 +2139,12 @@
   },
   {
     "firstScreeningAt": "2026-09-23T17:00:00.000Z",
-    "id": "movie-trpke-sviatky",
-    "title": "Trpké sviatky"
+    "id": "movie-trpke-sviatky-2026",
+    "title": "Trpké sviatky",
+    "releaseYear": "2026",
+    "originalTitle": "Amarga Navidad",
+    "imdbId": "tt28088049",
+    "tmdbId": 1088548
   },
   {
     "firstScreeningAt": "2026-09-27T20:00:00+02:00",
@@ -2146,6 +2241,15 @@
     "originalTitle": "Verity",
     "imdbId": "tt32261958",
     "tmdbId": 1283515
+  },
+  {
+    "firstScreeningAt": "2026-12-27T16:00:00+01:00",
+    "id": "movie-vermeer-najvacsia-vystava-pribehy-umenia-2023",
+    "title": "Vermeer - najväčšia výstava | Príbehy umenia",
+    "releaseYear": "2023",
+    "originalTitle": "Vermeer - The Greatest Exhibition",
+    "imdbId": "tt27237290",
+    "tmdbId": 1035090
   },
   {
     "firstScreeningAt": "2026-12-13T20:00:00+01:00",
@@ -2249,9 +2353,9 @@
   {
     "firstScreeningAt": "2026-12-03T16:00:00.000Z",
     "id": "movie-wildwood-tajomstvo-zakazaneho-lesa",
-    "title": "Wildwood: Tajomstvo zakázaného lesa",
+    "title": "WILDWOOD: TAJOMSTVO ZAKÁZANÉHO LESA",
     "releaseYear": "2026",
-    "originalTitle": "Wildwood",
+    "originalTitle": "Wildwood (2026, Travis Knight)",
     "imdbId": "tt2056785",
     "tmdbId": 791523
   },
@@ -2314,6 +2418,14 @@
     "originalTitle": "Coward",
     "imdbId": "tt39328391",
     "tmdbId": 1437981
+  },
+  {
+    "firstScreeningAt": "2026-12-08T18:20:00+01:00",
+    "id": "movie-zeleny-dvor-1979",
+    "title": "Zelený dvor",
+    "releaseYear": "1979",
+    "originalTitle": "Égigérő fű",
+    "imdbId": "tt0121929"
   },
   {
     "firstScreeningAt": "2027-01-19T18:00:00+01:00",
@@ -2380,6 +2492,13 @@
     "id": "movie-zeny-v-liehu-2026",
     "title": "ŽENY V LIEHU",
     "releaseYear": "2026"
+  },
+  {
+    "firstScreeningAt": "2026-12-05T14:40:00+01:00",
+    "id": "movie-zivot-alebo-film-2026",
+    "title": "Život alebo film",
+    "releaseYear": "2026",
+    "originalTitle": "Život alebo film"
   },
   {
     "firstScreeningAt": "2026-09-25T20:00:00+02:00",
