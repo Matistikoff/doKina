@@ -271,6 +271,13 @@
   },
   {
     "firstScreeningAt": "2026-12-14T19:15:00+01:00",
+    "id": "movie-danton-restaurovana-klasika-1982",
+    "title": "Danton | reštaurovaná klasika",
+    "releaseYear": "1982",
+    "originalTitle": "Danton"
+  },
+  {
+    "firstScreeningAt": "2026-12-14T19:15:00+01:00",
     "id": "movie-danton-restaurovana-klasika-1983",
     "title": "Danton | reštaurovaná klasika",
     "releaseYear": "1983",
@@ -503,7 +510,7 @@
   {
     "firstScreeningAt": "2026-11-21T14:15:00.000Z",
     "id": "movie-ebenezer-vianocna-koleda",
-    "title": "EBENEZER: VIANOČNÁ KOLEDA",
+    "title": "Ebenezer: Vianočná koleda",
     "releaseYear": "2026",
     "originalTitle": "Ebenezer: A Christmas Carol",
     "imdbId": "tt38773219",
@@ -608,10 +615,10 @@
   },
   {
     "firstScreeningAt": "2026-09-20T16:00:00+02:00",
-    "id": "movie-gauguin",
-    "title": "GAUGUIN",
+    "id": "movie-gauguin-pribehy-umenia-2017",
+    "title": "Gauguin | Príbehy umenia",
     "releaseYear": "2017",
-    "originalTitle": "Gauguin: Voyage to Tahiti",
+    "originalTitle": "Gauguin - Voyage de Tahiti",
     "imdbId": "tt6330052",
     "tmdbId": 446132
   },
@@ -669,8 +676,8 @@
   },
   {
     "firstScreeningAt": "2026-11-20T18:00:00+01:00",
-    "id": "movie-chica-checa",
-    "title": "CHICA CHECA",
+    "id": "movie-chica-checa-2026",
+    "title": "Chica Checa",
     "releaseYear": "2026",
     "originalTitle": "Chica Checa",
     "imdbId": "tt13665532",
@@ -2492,6 +2499,12 @@
     "id": "movie-zeny-v-liehu-2026",
     "title": "ŽENY V LIEHU",
     "releaseYear": "2026"
+  },
+  {
+    "firstScreeningAt": "2026-12-07T18:20:00+01:00",
+    "id": "movie-zivocisna-vyroba-rezy-kratkym-filmom",
+    "title": "Živočíšna výroba | Rezy krátkym filmom",
+    "originalTitle": "Živočíšna výroba"
   },
   {
     "firstScreeningAt": "2026-12-05T14:40:00+01:00",
