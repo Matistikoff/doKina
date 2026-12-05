@@ -213,7 +213,9 @@
     "id": "movie-bulvar",
     "title": "Bulvár",
     "releaseYear": "2026",
-    "originalTitle": "Ink"
+    "originalTitle": "Ink",
+    "imdbId": "tt37967547",
+    "tmdbId": 1532610
   },
   {
     "firstScreeningAt": "2026-11-23T18:10:00+01:00",
@@ -552,6 +554,13 @@
     "imdbId": "tt39602336"
   },
   {
+    "firstScreeningAt": "2026-12-06T15:40:00+01:00",
+    "id": "movie-fest-anca-2026-najlepsie-animovane-filmy-pre-deti-2026",
+    "title": "Fest Anča 2026: Najlepšie animované filmy pre deti",
+    "releaseYear": "2026",
+    "originalTitle": "Fest Anča 2026: Najlepšie animované filmy pre deti 2026"
+  },
+  {
     "firstScreeningAt": "2026-11-22T18:10:00+01:00",
     "id": "movie-ffi-kratasy-is-it-cold-in-the-water-ffi-2026-2026",
     "title": "FFi kraťasy: Is It Cold In The Water? | FFi 2026",
@@ -580,7 +589,7 @@
   },
   {
     "firstScreeningAt": "2026-11-22T17:15:00.000Z",
-    "id": "movie-fjord-2026",
+    "id": "movie-fjord",
     "title": "Fjord",
     "releaseYear": "2026",
     "originalTitle": "Fjord",
@@ -764,6 +773,15 @@
     "originalTitle": "Her Private Hell",
     "imdbId": "tt36629665",
     "tmdbId": 1469342
+  },
+  {
+    "firstScreeningAt": "2026-12-14T13:10:00+01:00",
+    "id": "movie-jfk-navrat-za-zrkadlom",
+    "title": "JFK NÁVRAT: ZA ZRKADLOM",
+    "releaseYear": "2021",
+    "originalTitle": "JFK Revisited: Through the Looking Glass",
+    "imdbId": "tt11173544",
+    "tmdbId": 836486
   },
   {
     "firstScreeningAt": "2026-11-22T20:30:00+01:00",
@@ -1114,6 +1132,15 @@
     "tmdbId": 1687998
   },
   {
+    "firstScreeningAt": "2026-12-16T13:05:00+01:00",
+    "id": "movie-miluj-svojho-robota",
+    "title": "MILUJ SVOJHO ROBOTA",
+    "releaseYear": "2021",
+    "originalTitle": "Ich bin dein Mensch",
+    "imdbId": "tt13087796",
+    "tmdbId": 795813
+  },
+  {
     "firstScreeningAt": "2026-09-04T12:10:00+02:00",
     "id": "movie-mimoni-a-monstra-2026",
     "title": "Mimoni a monštrá",
@@ -1126,6 +1153,15 @@
     "title": "MINOTAUR",
     "releaseYear": "2026",
     "originalTitle": "Minotaure"
+  },
+  {
+    "firstScreeningAt": "2026-12-10T15:15:00+01:00",
+    "id": "movie-mladi-milenci",
+    "title": "MLADÍ MILENCI",
+    "releaseYear": "2021",
+    "originalTitle": "Les jeunes amants",
+    "imdbId": "tt13462472",
+    "tmdbId": 811211
   },
   {
     "firstScreeningAt": "2026-09-06T16:00:00+02:00",
@@ -1238,9 +1274,9 @@
     "originalTitle": "The End of Oak Street"
   },
   {
-    "firstScreeningAt": "2026-12-18T18:00:00.000Z",
-    "id": "movie-na-nove-zaciatky-2025",
-    "title": "NA NOVÉ ZAČIATKY!",
+    "firstScreeningAt": "2026-12-10T13:15:00+01:00",
+    "id": "movie-na-nove-zaciatky",
+    "title": "Na nové začiatky!",
     "releaseYear": "2025",
     "originalTitle": "To New Beginnings",
     "imdbId": "tt38285001",
@@ -1278,6 +1314,15 @@
     "originalTitle": "Systemsprenger",
     "imdbId": "tt8535968",
     "tmdbId": 567410
+  },
+  {
+    "firstScreeningAt": "2026-12-20T18:00:00+01:00",
+    "id": "movie-nedela-goya-on-tour-2025",
+    "title": "Nedeľa | GOYA ON TOUR",
+    "releaseYear": "2025",
+    "originalTitle": "Los Domingos",
+    "imdbId": "tt35513027",
+    "tmdbId": 1443576
   },
   {
     "firstScreeningAt": "2026-09-04T17:40:00+02:00",
@@ -1493,8 +1538,8 @@
   },
   {
     "firstScreeningAt": "2026-11-21T13:40:00+01:00",
-    "id": "movie-pat-a-mat-spat-na-vidieku-inkluzivne-kino-pre-deti-2026",
-    "title": "Pat a Mat: Späť na vidieku | Inkluzívne kino pre deti",
+    "id": "movie-pat-a-mat-spat-na-vidieku",
+    "title": "PAT A MAT: SPÄŤ NA VIDIEKU",
     "releaseYear": "2026",
     "originalTitle": "Pat a Mat: Zpátky na venkově",
     "imdbId": "tt49237014",
@@ -1577,6 +1622,15 @@
     "tmdbId": 1791470
   },
   {
+    "firstScreeningAt": "2026-12-18T18:00:00+01:00",
+    "id": "movie-pocujes-ma-goya-on-tour-2025",
+    "title": "Počuješ ma? | GOYA ON TOUR",
+    "releaseYear": "2025",
+    "originalTitle": "Sorda",
+    "imdbId": "tt26923797",
+    "tmdbId": 1303613
+  },
+  {
     "firstScreeningAt": "2026-12-10T18:00:00+01:00",
     "id": "movie-pomahat-a-chranit-stories-from-ireland-2011",
     "title": "Pomáhať a chrániť | Stories from Ireland",
@@ -1592,6 +1646,15 @@
     "releaseYear": "2026",
     "originalTitle": "Posledná sezóna",
     "tmdbId": 1448030
+  },
+  {
+    "firstScreeningAt": "2026-12-10T13:00:00+01:00",
+    "id": "movie-posledny-viking",
+    "title": "POSLEDNÝ VIKING",
+    "releaseYear": "2025",
+    "originalTitle": "Den Sidste Viking",
+    "imdbId": "tt27817389",
+    "tmdbId": 1295400
   },
   {
     "firstScreeningAt": "2026-11-22T15:50:00+01:00",
@@ -1913,6 +1976,15 @@
     "originalTitle": "Sip & Paint + Piesne zeme"
   },
   {
+    "firstScreeningAt": "2026-12-19T18:00:00+01:00",
+    "id": "movie-sirat-goya-on-tour-2025",
+    "title": "Sirat | GOYA ON TOUR",
+    "releaseYear": "2025",
+    "originalTitle": "Sirat",
+    "imdbId": "tt32298285",
+    "tmdbId": 1151272
+  },
+  {
     "firstScreeningAt": "2026-11-22T13:00:00+01:00",
     "id": "movie-slobodny-v-srdci-ffi-2026-2025",
     "title": "Slobodný v srdci | FFi 2026",
@@ -1986,7 +2058,8 @@
     "id": "movie-studio-dva-divadlo-beckham-priamy-prenos-derniery-2027",
     "title": "Studio DVA divadlo: Beckham | Priamy prenos derniéry",
     "releaseYear": "2027",
-    "originalTitle": "Studio DVA divadlo: Beckham"
+    "originalTitle": "Studio DVA divadlo: Beckham",
+    "tmdbId": 1853482
   },
   {
     "firstScreeningAt": "2026-09-07T19:30:00+02:00",
@@ -2286,7 +2359,7 @@
   {
     "firstScreeningAt": "2026-11-26T20:00:00+01:00",
     "id": "movie-vivaldi-a-ja",
-    "title": "Vivaldi a ja",
+    "title": "VIVALDI A JA",
     "releaseYear": "2025",
     "originalTitle": "Primavera",
     "imdbId": "tt33586629"
