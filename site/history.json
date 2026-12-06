@@ -333,7 +333,7 @@
   {
     "firstScreeningAt": "2026-11-20T15:10:00+01:00",
     "id": "movie-divoky-kon-devat",
-    "title": "DIVOKÝ KÔŇ DEVÄŤ",
+    "title": "Divoký kôň deväť",
     "releaseYear": "2026",
     "originalTitle": "Wild Horse Nine",
     "imdbId": "tt15799564",
@@ -503,7 +503,7 @@
   },
   {
     "firstScreeningAt": "2026-11-20T21:00:00+01:00",
-    "id": "movie-dve-deci-tusu-2026",
+    "id": "movie-dve-deci-tusu",
     "title": "Dve deci tušu",
     "releaseYear": "2026",
     "originalTitle": "Dvě deci tuše",
@@ -637,7 +637,8 @@
     "title": "George Michael: The Faith Tour",
     "releaseYear": "2026",
     "originalTitle": "George Michael: The Faith Tour",
-    "imdbId": "tt40564737"
+    "imdbId": "tt40564737",
+    "tmdbId": 1649403
   },
   {
     "firstScreeningAt": "2026-09-11T17:00:00.000Z",
@@ -741,7 +742,7 @@
   {
     "firstScreeningAt": "2026-11-20T16:35:00+01:00",
     "id": "movie-ja-rocky",
-    "title": "JA, ROCKY",
+    "title": "Ja, Rocky",
     "releaseYear": "2026",
     "originalTitle": "I Play Rocky",
     "imdbId": "tt11995650",
@@ -1251,9 +1252,14 @@
     "tmdbId": 1458914
   },
   {
+    "firstScreeningAt": "2026-12-09T18:00:00.000Z",
+    "id": "movie-mysli-ako-rys",
+    "title": "Mysli ako rys"
+  },
+  {
     "firstScreeningAt": "2026-11-27T18:30:00+01:00",
-    "id": "movie-mysli-ako-rys-predpremiera-za-ucasti-tvorcov-2026",
-    "title": "Mysli ako rys | predpremiéra za účasti tvorcov",
+    "id": "movie-mysli-ako-rys-predpremiera-za-ucasti-tvorcov-filmu",
+    "title": "MYSLI AKO RYS (Predpremiéra za účasti tvorcov filmu)",
     "releaseYear": "2026",
     "originalTitle": "Think Like a Lynx"
   },
@@ -2277,7 +2283,7 @@
   {
     "firstScreeningAt": "2026-11-20T19:00:00+01:00",
     "id": "movie-uvidis-vsetko",
-    "title": "Uvidíš všetko",
+    "title": "UVIDÍŠ VŠETKO",
     "releaseYear": "2026",
     "originalTitle": "You Can See Everything",
     "imdbId": "tt45368240",
@@ -2441,7 +2447,7 @@
   },
   {
     "firstScreeningAt": "2026-11-24T20:30:00+01:00",
-    "id": "movie-wirbel-2026",
+    "id": "movie-wirbel",
     "title": "Wirbel",
     "releaseYear": "2026",
     "originalTitle": "Wirbel",
