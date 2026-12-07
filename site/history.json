@@ -100,8 +100,8 @@
   },
   {
     "firstScreeningAt": "2026-11-28T14:30:00.000Z",
-    "id": "movie-asterix-a-obelix-kralovstvo-nubie",
-    "title": "ASTERIX A OBELIX: KRÁĽOVSTVO NÚBIE",
+    "id": "movie-asterix-a-obelix-kralovstvo-nubie-2026",
+    "title": "Asterix a Obelix: Kráľovstvo Núbie",
     "releaseYear": "2026",
     "originalTitle": "Astérix et le Royaume de Nubie",
     "imdbId": "tt32243339",
@@ -273,19 +273,19 @@
   },
   {
     "firstScreeningAt": "2026-12-14T19:15:00+01:00",
-    "id": "movie-danton-restaurovana-klasika-1982",
-    "title": "Danton | reštaurovaná klasika",
-    "releaseYear": "1982",
-    "originalTitle": "Danton"
-  },
-  {
-    "firstScreeningAt": "2026-12-14T19:15:00+01:00",
     "id": "movie-danton-restaurovana-klasika-1983",
     "title": "Danton | reštaurovaná klasika",
     "releaseYear": "1983",
     "originalTitle": "Danton",
     "imdbId": "tt0083789",
     "tmdbId": 4202
+  },
+  {
+    "firstScreeningAt": "2026-12-14T19:15:00+01:00",
+    "id": "movie-danton-restaurovana-klasika-1982",
+    "title": "Danton | Reštaurovaná klasika",
+    "releaseYear": "1982",
+    "originalTitle": "Danton"
   },
   {
     "firstScreeningAt": "2026-09-22T18:30:00+02:00",
@@ -400,6 +400,14 @@
     "releaseYear": "2026"
   },
   {
+    "firstScreeningAt": "2027-01-18T19:30:00+01:00",
+    "id": "movie-donnie-darko-2001",
+    "title": "Donnie Darko",
+    "releaseYear": "2001",
+    "originalTitle": "Donnie Darko",
+    "imdbId": "tt0246578"
+  },
+  {
     "firstScreeningAt": "2026-12-01T19:00:00+01:00",
     "id": "movie-double-bill-la-jetee-la-jetee-the-fifth-shot",
     "title": "Double bill: La Jetée & La Jetée, the Fifth Shot"
@@ -503,7 +511,7 @@
   },
   {
     "firstScreeningAt": "2026-11-20T21:00:00+01:00",
-    "id": "movie-dve-deci-tusu",
+    "id": "movie-dve-deci-tusu-2026",
     "title": "Dve deci tušu",
     "releaseYear": "2026",
     "originalTitle": "Dvě deci tuše",
@@ -511,10 +519,10 @@
   },
   {
     "firstScreeningAt": "2026-11-21T14:15:00.000Z",
-    "id": "movie-ebenezer-vianocna-koleda",
+    "id": "movie-ebenezer-vianocna-koleda-2026",
     "title": "Ebenezer: Vianočná koleda",
     "releaseYear": "2026",
-    "originalTitle": "Ebenezer: A Christmas Carol",
+    "originalTitle": "Ebenezer: Christmas Carol",
     "imdbId": "tt38773219",
     "tmdbId": 1567605
   },
@@ -708,6 +716,14 @@
     "releaseYear": "2026"
   },
   {
+    "firstScreeningAt": "2026-12-14T17:40:00+01:00",
+    "id": "movie-igor-a-potom-2026",
+    "title": "Igor a potom",
+    "releaseYear": "2026",
+    "originalTitle": "Igor a potom",
+    "tmdbId": 1713763
+  },
+  {
     "firstScreeningAt": "2026-11-24T20:20:00+01:00",
     "id": "movie-imaginarne-lasky-ffi-2026-2010",
     "title": "Imaginárne lásky | FFi 2026",
@@ -741,7 +757,7 @@
   },
   {
     "firstScreeningAt": "2026-11-20T16:35:00+01:00",
-    "id": "movie-ja-rocky",
+    "id": "movie-ja-rocky-2026",
     "title": "Ja, Rocky",
     "releaseYear": "2026",
     "originalTitle": "I Play Rocky",
@@ -768,8 +784,8 @@
   },
   {
     "firstScreeningAt": "2026-11-20T15:30:00+01:00",
-    "id": "movie-jej-sukromne-peklo",
-    "title": "JEJ SÚKROMNÉ PEKLO",
+    "id": "movie-jej-sukromne-peklo-2026",
+    "title": "Jej súkromné peklo",
     "releaseYear": "2026",
     "originalTitle": "Her Private Hell",
     "imdbId": "tt36629665",
@@ -1133,7 +1149,7 @@
     "tmdbId": 1687998
   },
   {
-    "firstScreeningAt": "2026-12-16T13:05:00+01:00",
+    "firstScreeningAt": "2026-12-16T13:00:00+01:00",
     "id": "movie-miluj-svojho-robota",
     "title": "MILUJ SVOJHO ROBOTA",
     "releaseYear": "2021",
@@ -1209,8 +1225,8 @@
   },
   {
     "firstScreeningAt": "2026-11-27T20:20:00+01:00",
-    "id": "movie-musime-prezit",
-    "title": "MUSÍME PREŽIŤ",
+    "id": "movie-musime-prezit-2026",
+    "title": "Musíme prežiť",
     "releaseYear": "2026",
     "originalTitle": "We Have to Survive",
     "imdbId": "tt21311250",
@@ -1381,7 +1397,7 @@
   },
   {
     "firstScreeningAt": "2026-12-03T17:15:00+01:00",
-    "id": "movie-nieco-ako-rodina-2026",
+    "id": "movie-nieco-ako-rodina",
     "title": "NIEČO AKO RODINA",
     "releaseYear": "2026",
     "originalTitle": "Něco jako rodina",
@@ -2104,6 +2120,15 @@
     "imdbId": "tt0176139"
   },
   {
+    "firstScreeningAt": "2026-12-13T16:10:00+01:00",
+    "id": "movie-sipkari-2026",
+    "title": "Šípkari",
+    "releaseYear": "2026",
+    "originalTitle": "Šípkari",
+    "imdbId": "tt49237008",
+    "tmdbId": 1764157
+  },
+  {
     "firstScreeningAt": "2026-09-08T18:20:00+02:00",
     "id": "movie-stastie-pre-troch-1985",
     "title": "Šťastie pre troch",
@@ -2372,8 +2397,8 @@
   },
   {
     "firstScreeningAt": "2026-11-25T13:00:00+01:00",
-    "id": "movie-vlci",
-    "title": "VLCI",
+    "id": "movie-vlci-2025",
+    "title": "Vlci",
     "releaseYear": "2025",
     "originalTitle": "Wolves"
   },
