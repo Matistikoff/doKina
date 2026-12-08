@@ -333,7 +333,7 @@
   {
     "firstScreeningAt": "2026-11-20T15:10:00+01:00",
     "id": "movie-divoky-kon-devat",
-    "title": "Divoký kôň deväť",
+    "title": "DIVOKÝ KÔŇ DEVÄŤ",
     "releaseYear": "2026",
     "originalTitle": "Wild Horse Nine",
     "imdbId": "tt15799564",
@@ -2173,6 +2173,15 @@
     "originalTitle": "En corps"
   },
   {
+    "firstScreeningAt": "2026-12-15T18:00:00+01:00",
+    "id": "movie-the-last-shaman-diskusia-kruh-zeme-o-z",
+    "title": "THE LAST SHAMAN + DISKUSIA - KRUH ZEME o.z.",
+    "releaseYear": "2017",
+    "originalTitle": "The Last Shaman",
+    "imdbId": "tt3511124",
+    "tmdbId": 451474
+  },
+  {
     "firstScreeningAt": "2026-12-16T19:00:00+01:00",
     "id": "movie-there-is-no-place-like-home-video-the-super-8-years",
     "title": "There is no place like home video: The Super 8 Years",
@@ -2463,10 +2472,10 @@
   },
   {
     "firstScreeningAt": "2026-12-03T16:00:00.000Z",
-    "id": "movie-wildwood-tajomstvo-zakazaneho-lesa",
-    "title": "WILDWOOD: TAJOMSTVO ZAKÁZANÉHO LESA",
+    "id": "movie-wildwood-tajomstvo-zakazaneho-lesa-2026",
+    "title": "Wildwood: Tajomstvo zakázaného lesa",
     "releaseYear": "2026",
-    "originalTitle": "Wildwood (2026, Travis Knight)",
+    "originalTitle": "Wildwood",
     "imdbId": "tt2056785",
     "tmdbId": 791523
   },
