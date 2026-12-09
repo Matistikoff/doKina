@@ -880,6 +880,11 @@
     "originalTitle": "Topio stin omichli"
   },
   {
+    "firstScreeningAt": "2026-12-20T15:00:00.000Z",
+    "id": "movie-kralovsky-balet-luskacik",
+    "title": "Kráľovský balet: Luskáčik"
+  },
+  {
     "firstScreeningAt": "2026-09-11T18:20:00+02:00",
     "id": "movie-kronika-vopred-ohlasenej-smrti-vyrocia-100-irena-papas-1987",
     "title": "Kronika vopred ohlásenej smrti | Výročia 100: Irena Papas",
@@ -964,9 +969,13 @@
     "originalTitle": "Láska"
   },
   {
-    "firstScreeningAt": "2026-12-20T17:30:00.000Z",
-    "id": "movie-laska-nebeska",
-    "title": "Láska nebeská"
+    "firstScreeningAt": "2026-12-18T20:15:00+01:00",
+    "id": "movie-laska-nebeska-2003",
+    "title": "Láska nebeská",
+    "releaseYear": "2003",
+    "originalTitle": "Love Actually",
+    "imdbId": "tt0314331",
+    "tmdbId": 508
   },
   {
     "firstScreeningAt": "2026-09-07T13:30:00+02:00",
@@ -1129,6 +1138,15 @@
     "originalTitle": "Militantropos",
     "imdbId": "tt36554869",
     "tmdbId": 1464885
+  },
+  {
+    "firstScreeningAt": "2026-12-11T18:45:00.000Z",
+    "id": "movie-milovany",
+    "title": "Milovaný",
+    "releaseYear": "2026",
+    "originalTitle": "El ser querido",
+    "imdbId": "tt33451014",
+    "tmdbId": 1074074
   },
   {
     "firstScreeningAt": "2026-11-27T15:30:00+01:00",
