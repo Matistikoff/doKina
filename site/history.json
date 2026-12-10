@@ -70,9 +70,12 @@
   },
   {
     "firstScreeningAt": "2026-12-18T16:00:00.000Z",
-    "id": "movie-angry-birds-vo-filme-3-2026",
-    "title": "ANGRY BIRDS VO FILME 3",
-    "releaseYear": "2026"
+    "id": "movie-angry-birds-vo-filme-3",
+    "title": "Angry Birds vo filme 3",
+    "releaseYear": "2026",
+    "originalTitle": "The Angry Birds Movie 3",
+    "imdbId": "tt32557122",
+    "tmdbId": 1300926
   },
   {
     "firstScreeningAt": "2026-09-10T13:30:00+02:00",
@@ -100,8 +103,8 @@
   },
   {
     "firstScreeningAt": "2026-11-28T14:30:00.000Z",
-    "id": "movie-asterix-a-obelix-kralovstvo-nubie-2026",
-    "title": "Asterix a Obelix: Kráľovstvo Núbie",
+    "id": "movie-asterix-a-obelix-kralovstvo-nubie",
+    "title": "ASTERIX A OBELIX: KRÁĽOVSTVO NÚBIE",
     "releaseYear": "2026",
     "originalTitle": "Astérix et le Royaume de Nubie",
     "imdbId": "tt32243339",
@@ -121,6 +124,14 @@
     "id": "movie-avengers-zrod-doctora-dooma-2026",
     "title": "Avengers: Zrod Doctora Dooma",
     "releaseYear": "2026"
+  },
+  {
+    "firstScreeningAt": "2026-12-19T14:50:00+01:00",
+    "id": "movie-avengers-zrod-doktora-dooma",
+    "title": "AVENGERS: ZROD DOKTORA DOOMA",
+    "releaseYear": "2026",
+    "originalTitle": "Avengers: Doomsday",
+    "imdbId": "tt21357150"
   },
   {
     "firstScreeningAt": "2026-09-15T18:20:00+02:00",
@@ -148,8 +159,8 @@
   },
   {
     "firstScreeningAt": "2026-12-03T19:05:00+01:00",
-    "id": "movie-behemot-2026",
-    "title": "Behemot!",
+    "id": "movie-behemot",
+    "title": "BEHEMOT!",
     "releaseYear": "2026",
     "originalTitle": "Behemoth!",
     "imdbId": "tt36415529",
@@ -486,7 +497,7 @@
   },
   {
     "firstScreeningAt": "2026-12-15T18:30:00.000Z",
-    "id": "movie-duna-cast-tretia-2026",
+    "id": "movie-duna-cast-tretia",
     "title": "Duna: Časť tretia",
     "releaseYear": "2026",
     "originalTitle": "Dune: Part Three",
@@ -970,7 +981,7 @@
   },
   {
     "firstScreeningAt": "2026-12-18T20:15:00+01:00",
-    "id": "movie-laska-nebeska-2003",
+    "id": "movie-laska-nebeska",
     "title": "Láska nebeská",
     "releaseYear": "2003",
     "originalTitle": "Love Actually",
@@ -1106,6 +1117,15 @@
     "imdbId": "tt33400312"
   },
   {
+    "firstScreeningAt": "2026-12-30T17:10:00+01:00",
+    "id": "movie-megalopolis",
+    "title": "MEGALOPOLIS",
+    "releaseYear": "2024",
+    "originalTitle": "Megalopolis",
+    "imdbId": "tt10128846",
+    "tmdbId": 592831
+  },
+  {
     "firstScreeningAt": "2026-11-21T18:30:00+01:00",
     "id": "movie-melonova-zena-ffi-2026-1996",
     "title": "Melónová žena | FFi 2026",
@@ -1122,6 +1142,15 @@
     "originalTitle": "Město otců",
     "imdbId": "tt43329563",
     "tmdbId": 1707363
+  },
+  {
+    "firstScreeningAt": "2026-12-30T19:50:00+01:00",
+    "id": "movie-metropolis",
+    "title": "METROPOLIS",
+    "releaseYear": "1927",
+    "originalTitle": "Metropolis",
+    "imdbId": "tt0017136",
+    "tmdbId": 19
   },
   {
     "firstScreeningAt": "2026-09-24T15:00:00.000Z",
@@ -1545,6 +1574,15 @@
     "tmdbId": 1084814
   },
   {
+    "firstScreeningAt": "2026-12-19T19:20:00+01:00",
+    "id": "movie-pan-tadeas",
+    "title": "PÁN TADEÁŠ",
+    "releaseYear": "1999",
+    "originalTitle": "Pan Tadeusz",
+    "imdbId": "tt0170351",
+    "tmdbId": 4966
+  },
+  {
     "firstScreeningAt": "2026-11-21T14:30:00+01:00",
     "id": "movie-papierove-hlavy-1995",
     "title": "Papierové hlavy",
@@ -1895,6 +1933,11 @@
     "imdbId": "tt3626076"
   },
   {
+    "firstScreeningAt": "2026-12-20T13:00:00.000Z",
+    "id": "movie-rodinne-sviatky",
+    "title": "Rodinné sviatky"
+  },
+  {
     "firstScreeningAt": "2026-12-22T20:00:00+01:00",
     "id": "movie-rok-nula-narodenie-krista-2026",
     "title": "ROK NULA: NARODENIE KRISTA",
@@ -2113,6 +2156,24 @@
     "firstScreeningAt": "2026-12-06T13:30:00.000Z",
     "id": "movie-sv-mikulas-a-strateny-list",
     "title": "Sv. Mikuláš a stratený list"
+  },
+  {
+    "firstScreeningAt": "2026-12-30T20:00:00+01:00",
+    "id": "movie-svata-hora",
+    "title": "SVÄTÁ HORA",
+    "releaseYear": "1973",
+    "originalTitle": "Holy mountain",
+    "imdbId": "tt0071615",
+    "tmdbId": 8327
+  },
+  {
+    "firstScreeningAt": "2026-12-29T15:00:00+01:00",
+    "id": "movie-sviatky-pokoja-a-mieru",
+    "title": "SVIATKY POKOJA A MIERU",
+    "releaseYear": "2018",
+    "originalTitle": "Den tid pa aret",
+    "imdbId": "tt7947470",
+    "tmdbId": 489146
   },
   {
     "firstScreeningAt": "2026-09-04T15:30:00+02:00",
@@ -2490,8 +2551,8 @@
   },
   {
     "firstScreeningAt": "2026-12-03T16:00:00.000Z",
-    "id": "movie-wildwood-tajomstvo-zakazaneho-lesa-2026",
-    "title": "Wildwood: Tajomstvo zakázaného lesa",
+    "id": "movie-wildwood-tajomstvo-zakazaneho-lesa-titulky-2026",
+    "title": "Wildwood: Tajomstvo zakázaného lesa (titulky)",
     "releaseYear": "2026",
     "originalTitle": "Wildwood",
     "imdbId": "tt2056785",
@@ -2573,6 +2634,15 @@
     "originalTitle": "Zem spieva",
     "imdbId": "tt0024799",
     "tmdbId": 266275
+  },
+  {
+    "firstScreeningAt": "2026-12-28T17:15:00+01:00",
+    "id": "movie-zimne-prazdniny",
+    "title": "ZIMNÉ PRÁZDNINY",
+    "releaseYear": "2023",
+    "originalTitle": "The Holdovers",
+    "imdbId": "tt14849194",
+    "tmdbId": 840430
   },
   {
     "firstScreeningAt": "2026-09-21T18:20:00+02:00",
