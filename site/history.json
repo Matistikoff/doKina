@@ -609,7 +609,7 @@
   {
     "firstScreeningAt": "2026-11-22T17:15:00.000Z",
     "id": "movie-fjord",
-    "title": "Fjord",
+    "title": "FJORD",
     "releaseYear": "2026",
     "originalTitle": "Fjord",
     "imdbId": "tt35410859",
@@ -1321,8 +1321,8 @@
   },
   {
     "firstScreeningAt": "2026-11-27T18:30:00+01:00",
-    "id": "movie-mysli-ako-rys-predpremiera-za-ucasti-tvorcov-filmu",
-    "title": "MYSLI AKO RYS (Predpremiéra za účasti tvorcov filmu)",
+    "id": "movie-mysli-ako-rys-predpremiera",
+    "title": "MYSLI AKO RYS (Predpremiéra)",
     "releaseYear": "2026",
     "originalTitle": "Think Like a Lynx"
   },
@@ -1581,6 +1581,15 @@
     "originalTitle": "Pan Tadeusz",
     "imdbId": "tt0170351",
     "tmdbId": 4966
+  },
+  {
+    "firstScreeningAt": "2026-12-19T18:30:00+01:00",
+    "id": "movie-panna-nikt",
+    "title": "PANNA NIKT",
+    "releaseYear": "1996",
+    "originalTitle": "Panna Nikt",
+    "imdbId": "tt0117286",
+    "tmdbId": 80652
   },
   {
     "firstScreeningAt": "2026-11-21T14:30:00+01:00",
@@ -1844,19 +1853,19 @@
     "tmdbId": 1545652
   },
   {
-    "firstScreeningAt": "2026-09-06T14:00:00.000Z",
-    "id": "movie-prisaham-ze-za-to-nemozem-2025",
+    "firstScreeningAt": "2026-09-09T17:30:00+02:00",
+    "id": "movie-prisaham-ze-za-to-nemozem",
     "title": "Prisahám, že za to nemôžem",
-    "releaseYear": "2025",
+    "releaseYear": "2026",
     "originalTitle": "I Swear",
     "imdbId": "tt31514146",
     "tmdbId": 1317149
   },
   {
-    "firstScreeningAt": "2026-09-09T17:30:00+02:00",
-    "id": "movie-prisaham-ze-za-to-nemozem",
-    "title": "PRISAHÁM, ŽE ZA TO NEMÔŽEM",
-    "releaseYear": "2026",
+    "firstScreeningAt": "2026-09-06T14:00:00.000Z",
+    "id": "movie-prisaham-ze-za-to-nemozem-2025",
+    "title": "Prisahám, že za to nemôžem",
+    "releaseYear": "2025",
     "originalTitle": "I Swear",
     "imdbId": "tt31514146",
     "tmdbId": 1317149
@@ -2013,7 +2022,7 @@
   {
     "firstScreeningAt": "2026-11-20T15:15:00.000Z",
     "id": "movie-santova-carovna-dielna",
-    "title": "SANTOVA ČAROVNÁ DIELŇA",
+    "title": "Santova čarovná dielňa",
     "releaseYear": "2026",
     "originalTitle": "Santa’s Workshop"
   },
@@ -2338,7 +2347,7 @@
   },
   {
     "firstScreeningAt": "2026-09-23T17:00:00.000Z",
-    "id": "movie-trpke-sviatky-2026",
+    "id": "movie-trpke-sviatky",
     "title": "Trpké sviatky",
     "releaseYear": "2026",
     "originalTitle": "Amarga Navidad",
@@ -2608,6 +2617,15 @@
     "releaseYear": "2026",
     "originalTitle": "El partido",
     "imdbId": "tt41593328"
+  },
+  {
+    "firstScreeningAt": "2027-02-11T19:30:00+01:00",
+    "id": "movie-zasej-obojky-a-sklidis-psy-music-film-2026",
+    "title": "Zasej obojky a sklidíš psy | Music & Film",
+    "releaseYear": "2026",
+    "originalTitle": "Zasej obojky a sklidíš psy",
+    "imdbId": "tt49021897",
+    "tmdbId": 1796214
   },
   {
     "firstScreeningAt": "2026-11-21T18:10:00+01:00",
