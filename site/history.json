@@ -1,5 +1,14 @@
 [
   {
+    "firstScreeningAt": "2026-12-20T16:00:00+01:00",
+    "id": "movie-k4-raffael-odhaleny-pribehy-umenia-2020",
+    "title": ">K4: Raffael odhalený | Príbehy umenia",
+    "releaseYear": "2020",
+    "originalTitle": "Raphael Revealed",
+    "imdbId": "tt13408634",
+    "tmdbId": 871434
+  },
+  {
     "firstScreeningAt": "2026-10-10T17:00:00+02:00",
     "id": "movie-20-storocie-novecento-1976",
     "title": "20. storočie (Novecento)",
@@ -222,9 +231,9 @@
   {
     "firstScreeningAt": "2026-12-04T19:00:00.000Z",
     "id": "movie-bulvar",
-    "title": "Bulvár",
+    "title": "BULVÁR",
     "releaseYear": "2026",
-    "originalTitle": "Ink",
+    "originalTitle": "INK",
     "imdbId": "tt37967547",
     "tmdbId": 1532610
   },
@@ -260,8 +269,8 @@
   },
   {
     "firstScreeningAt": "2026-11-20T20:20:00+01:00",
-    "id": "movie-club-kid",
-    "title": "CLUB KID",
+    "id": "movie-club-kid-2026",
+    "title": "Club Kid",
     "releaseYear": "2026",
     "originalTitle": "Club Kid",
     "imdbId": "tt38058097",
@@ -695,6 +704,15 @@
     "tmdbId": 1552684
   },
   {
+    "firstScreeningAt": "2026-12-19T20:30:00+01:00",
+    "id": "movie-hore-je-nebo-v-doline-som-ja-2024",
+    "title": "Hore je nebo, v doline som ja",
+    "releaseYear": "2024",
+    "originalTitle": "Hore je nebo, v doline som ja",
+    "imdbId": "tt28444100",
+    "tmdbId": 1361935
+  },
+  {
     "firstScreeningAt": "2026-11-21T19:00:00+01:00",
     "id": "movie-hry-o-zivot-usvit-zrebovania",
     "title": "HRY O ŽIVOT: ÚSVIT ŽREBOVANIA",
@@ -1041,6 +1059,12 @@
     "title": "London | FFi 2026",
     "releaseYear": "2026",
     "originalTitle": "London"
+  },
+  {
+    "firstScreeningAt": "2026-12-21T18:00:00+01:00",
+    "id": "movie-lutujeme-zatvorene-21-25-12-2026-prajeme-vam-krasne-sviatky",
+    "title": "Ľutujeme, zatvorené (21.- 25. 12. 2026) | Prajeme vám krásne sviatky!",
+    "originalTitle": "Sorry, we are closed today"
   },
   {
     "firstScreeningAt": "2026-09-09T17:30:00+02:00",
@@ -1412,6 +1436,15 @@
     "tmdbId": 1508701
   },
   {
+    "firstScreeningAt": "2026-12-20T11:00:00+01:00",
+    "id": "movie-nekonecny-pribeh-1984",
+    "title": "Nekonečný príbeh",
+    "releaseYear": "1984",
+    "originalTitle": "Die Unendliche Geschichte",
+    "imdbId": "tt0088323",
+    "tmdbId": 34584
+  },
+  {
     "firstScreeningAt": "2026-09-04T17:30:00.000Z",
     "id": "movie-nenavist",
     "title": "Nenávisť",
@@ -1602,8 +1635,12 @@
   },
   {
     "firstScreeningAt": "2026-12-17T18:30:00.000Z",
-    "id": "movie-papierovy-tiger",
-    "title": "Papierový tiger"
+    "id": "movie-papierovy-tiger-predpremiera-2026",
+    "title": "Papierový tiger | predpremiéra",
+    "releaseYear": "2026",
+    "originalTitle": "Paper Tiger",
+    "imdbId": "tt34385689",
+    "tmdbId": 1381273
   },
   {
     "firstScreeningAt": "2026-09-06T20:30:00+02:00",
@@ -1654,6 +1691,15 @@
     "originalTitle": "Pelle erobreren",
     "imdbId": "tt0093713",
     "tmdbId": 11174
+  },
+  {
+    "firstScreeningAt": "2026-12-19T16:20:00+01:00",
+    "id": "movie-perinbaba-restaurovana-klasika-sk-1985",
+    "title": "Perinbaba | Reštaurovaná klasika SK",
+    "releaseYear": "1985",
+    "originalTitle": "Perinbaba",
+    "imdbId": "tt0089800",
+    "tmdbId": 29180
   },
   {
     "firstScreeningAt": "2026-09-28T19:30:00+02:00",
@@ -1903,15 +1949,6 @@
     "originalTitle": "Queen Budapest"
   },
   {
-    "firstScreeningAt": "2026-12-20T16:00:00+01:00",
-    "id": "movie-raffael-odhaleny-pribehy-umenia-2020",
-    "title": "Raffael odhalený | Príbehy umenia",
-    "releaseYear": "2020",
-    "originalTitle": "Raphael Revealed",
-    "imdbId": "tt13408634",
-    "tmdbId": 871434
-  },
-  {
     "firstScreeningAt": "2026-09-20T19:00:00+02:00",
     "id": "movie-resident-evil-2026",
     "title": "RESIDENT EVIL",
@@ -2024,7 +2061,9 @@
     "id": "movie-santova-carovna-dielna",
     "title": "Santova čarovná dielňa",
     "releaseYear": "2026",
-    "originalTitle": "Santa’s Workshop"
+    "originalTitle": "Santa’s Workshop",
+    "imdbId": "tt41475646",
+    "tmdbId": 1578318
   },
   {
     "firstScreeningAt": "2026-11-24T18:10:00+01:00",
@@ -2347,7 +2386,7 @@
   },
   {
     "firstScreeningAt": "2026-09-23T17:00:00.000Z",
-    "id": "movie-trpke-sviatky",
+    "id": "movie-trpke-sviatky-2026",
     "title": "Trpké sviatky",
     "releaseYear": "2026",
     "originalTitle": "Amarga Navidad",
@@ -2560,8 +2599,8 @@
   },
   {
     "firstScreeningAt": "2026-12-03T16:00:00.000Z",
-    "id": "movie-wildwood-tajomstvo-zakazaneho-lesa-titulky-2026",
-    "title": "Wildwood: Tajomstvo zakázaného lesa (titulky)",
+    "id": "movie-wildwood-tajomstvo-zakazaneho-lesa-2026",
+    "title": "Wildwood: Tajomstvo zakázaného lesa",
     "releaseYear": "2026",
     "originalTitle": "Wildwood",
     "imdbId": "tt2056785",
