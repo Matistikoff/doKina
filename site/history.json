@@ -111,6 +111,11 @@
     "tmdbId": 1729677
   },
   {
+    "firstScreeningAt": "2027-01-16T18:00:00.000Z",
+    "id": "movie-artificial",
+    "title": "Artificial"
+  },
+  {
     "firstScreeningAt": "2026-11-28T14:30:00.000Z",
     "id": "movie-asterix-a-obelix-kralovstvo-nubie",
     "title": "ASTERIX A OBELIX: KRÁĽOVSTVO NÚBIE",
@@ -165,6 +170,12 @@
     "releaseYear": "2026",
     "originalTitle": "Bardotky",
     "tmdbId": 1514111
+  },
+  {
+    "firstScreeningAt": "2027-01-29T18:00:00.000Z",
+    "id": "movie-bedari",
+    "title": "Bedári",
+    "originalTitle": "Les Misérables"
   },
   {
     "firstScreeningAt": "2026-12-03T19:05:00+01:00",
@@ -696,8 +707,8 @@
   },
   {
     "firstScreeningAt": "2026-09-11T16:10:00+02:00",
-    "id": "movie-hlavicka-2026",
-    "title": "Hlavička",
+    "id": "movie-hlavicka-junior-kino-2026",
+    "title": "Hlavička | Junior kino",
     "originalTitle": "Glavonja",
     "releaseYear": "2026",
     "imdbId": "tt33049085",
@@ -1107,6 +1118,15 @@
     "originalTitle": "Máma a Táta jsou Boží",
     "imdbId": "tt44879121",
     "tmdbId": 1483625
+  },
+  {
+    "firstScreeningAt": "2027-01-30T18:00:00.000Z",
+    "id": "movie-mama-medvedica",
+    "title": "Mama medvedica",
+    "releaseYear": "2026",
+    "originalTitle": "Frost without Snow and Ice",
+    "imdbId": "tt40335152",
+    "tmdbId": 1648927
   },
   {
     "firstScreeningAt": "2026-09-08T13:30:00+02:00",
@@ -2167,6 +2187,15 @@
     "tmdbId": 969681
   },
   {
+    "firstScreeningAt": "2027-01-09T18:00:00.000Z",
+    "id": "movie-spomienka-na-princeznu-mumbi",
+    "title": "Spomienka na princeznú Mumbi",
+    "releaseYear": "2026",
+    "originalTitle": "Memory of Princess Mumbi",
+    "imdbId": "tt37670940",
+    "tmdbId": 1520504
+  },
+  {
     "firstScreeningAt": "2026-09-10T18:00:00+02:00",
     "id": "movie-spomienky-z-bazena",
     "title": "SPOMIENKY Z BAZÉNA",
@@ -2546,6 +2575,12 @@
     "originalTitle": "Wolfwalkers",
     "imdbId": "tt5198068",
     "tmdbId": 441130
+  },
+  {
+    "firstScreeningAt": "2027-01-15T18:00:00.000Z",
+    "id": "movie-vlkolak",
+    "title": "Vlkolak",
+    "originalTitle": "Werwulf"
   },
   {
     "firstScreeningAt": "2026-11-20T20:45:00+01:00",
