@@ -80,7 +80,7 @@
   {
     "firstScreeningAt": "2026-12-18T16:00:00.000Z",
     "id": "movie-angry-birds-vo-filme-3",
-    "title": "Angry Birds vo filme 3",
+    "title": "ANGRY BIRDS VO FILME 3",
     "releaseYear": "2026",
     "originalTitle": "The Angry Birds Movie 3",
     "imdbId": "tt32557122",
@@ -111,7 +111,7 @@
     "tmdbId": 1729677
   },
   {
-    "firstScreeningAt": "2027-01-16T18:00:00.000Z",
+    "firstScreeningAt": "2027-01-13T18:30:00.000Z",
     "id": "movie-artificial",
     "title": "Artificial"
   },
@@ -140,7 +140,7 @@
     "releaseYear": "2026"
   },
   {
-    "firstScreeningAt": "2026-12-19T14:50:00+01:00",
+    "firstScreeningAt": "2026-12-16T18:30:00+01:00",
     "id": "movie-avengers-zrod-doktora-dooma",
     "title": "AVENGERS: ZROD DOKTORA DOOMA",
     "releaseYear": "2026",
@@ -337,7 +337,7 @@
   {
     "firstScreeningAt": "2026-09-10T15:00:00.000Z",
     "id": "movie-diabol-nosi-pradu-2",
-    "title": "Diabol nosí Pradu 2",
+    "title": "DIABOL NOSÍ PRADU 2",
     "releaseYear": "2026",
     "originalTitle": "The Devil Wears Prada 2",
     "imdbId": "tt33612209",
@@ -478,6 +478,14 @@
     "tmdbId": 46212
   },
   {
+    "firstScreeningAt": "2027-01-02T15:40:00+01:00",
+    "id": "movie-drama",
+    "title": "DRÁMA",
+    "releaseYear": "2026",
+    "originalTitle": "The Drama",
+    "imdbId": "tt33071426"
+  },
+  {
     "firstScreeningAt": "2026-11-22T15:50:00+01:00",
     "id": "movie-drevorubac",
     "title": "DREVORUBAČ",
@@ -593,6 +601,11 @@
     "imdbId": "tt39602336"
   },
   {
+    "firstScreeningAt": "2027-01-28T16:30:00.000Z",
+    "id": "movie-everest-odvratena-strana",
+    "title": "Everest: Odvrátená strana"
+  },
+  {
     "firstScreeningAt": "2026-12-06T15:40:00+01:00",
     "id": "movie-fest-anca-2026-najlepsie-animovane-filmy-pre-deti-2026",
     "title": "Fest Anča 2026: Najlepšie animované filmy pre deti",
@@ -669,6 +682,15 @@
     "originalTitle": "Gauguin - Voyage de Tahiti",
     "imdbId": "tt6330052",
     "tmdbId": 446132
+  },
+  {
+    "firstScreeningAt": "2026-12-21T15:50:00+01:00",
+    "id": "movie-general-golian",
+    "title": "GENERÁL GOLIAN",
+    "releaseYear": "2026",
+    "originalTitle": "Generál Golian",
+    "imdbId": "tt38094347",
+    "tmdbId": 1545360
   },
   {
     "firstScreeningAt": "2026-11-21T12:00:00.000Z",
@@ -849,6 +871,15 @@
     "imdbId": "tt36955518"
   },
   {
+    "firstScreeningAt": "2027-01-03T10:30:00+01:00",
+    "id": "movie-jumanji-otvorena-hra",
+    "title": "JUMANJI: OTVORENÁ HRA",
+    "releaseYear": "2026",
+    "originalTitle": "Jumanji: Open World",
+    "imdbId": "tt26735127",
+    "tmdbId": 1260649
+  },
+  {
     "firstScreeningAt": "2026-09-05T17:00:00+02:00",
     "id": "movie-katy-perry-the-lifetimes-tour-live-from-paris-2026",
     "title": "Katy Perry: The Lifetimes Tour – Live From Paris",
@@ -918,6 +949,11 @@
     "title": "Krajina v hmle",
     "releaseYear": "1988",
     "originalTitle": "Topio stin omichli"
+  },
+  {
+    "firstScreeningAt": "2027-01-06T16:00:00.000Z",
+    "id": "movie-kral-kralov",
+    "title": "Kráľ kráľov"
   },
   {
     "firstScreeningAt": "2026-12-20T15:00:00.000Z",
@@ -1120,7 +1156,7 @@
     "tmdbId": 1483625
   },
   {
-    "firstScreeningAt": "2027-01-30T18:00:00.000Z",
+    "firstScreeningAt": "2027-01-21T16:30:00.000Z",
     "id": "movie-mama-medvedica",
     "title": "Mama medvedica",
     "releaseYear": "2026",
@@ -1412,12 +1448,29 @@
     "tmdbId": 1000135
   },
   {
+    "firstScreeningAt": "2027-01-02T18:00:00+01:00",
+    "id": "movie-najbohatsia-zena-na-svete",
+    "title": "NAJBOHATŠIA ŽENA NA SVETE",
+    "releaseYear": "2025",
+    "originalTitle": "La Femme la plus riche du monde",
+    "imdbId": "tt32759477",
+    "tmdbId": 1309725
+  },
+  {
     "firstScreeningAt": "2026-09-09T19:50:00+02:00",
     "id": "movie-najhorsi-clovek-na-svete-2021",
     "title": "Najhorší človek na svete",
     "releaseYear": "2021",
     "originalTitle": "The Worst Person in the World | Verdens verste menneske",
     "imdbId": "tt10370710"
+  },
+  {
+    "firstScreeningAt": "2027-01-04T13:20:00+01:00",
+    "id": "movie-najkrajsi-chlapec-na-svete",
+    "title": "NAJKRAJŠÍ CHLAPEC NA SVETE",
+    "releaseYear": "2021",
+    "originalTitle": "Världens vackraste pojke",
+    "imdbId": "tt8801666"
   },
   {
     "firstScreeningAt": "2026-09-11T18:30:00+02:00",
@@ -1472,6 +1525,11 @@
     "originalTitle": "La Haine",
     "imdbId": "tt0113247",
     "tmdbId": 406
+  },
+  {
+    "firstScreeningAt": "2027-01-08T16:00:00.000Z",
+    "id": "movie-neskrotne-princezne",
+    "title": "Neskrotné princezné"
   },
   {
     "firstScreeningAt": "2026-09-14T13:30:00+02:00",
@@ -1562,7 +1620,7 @@
   {
     "firstScreeningAt": "2026-09-04T13:50:00+02:00",
     "id": "movie-odysea",
-    "title": "Odysea",
+    "title": "ODYSEA",
     "releaseYear": "2026",
     "originalTitle": "The Odyssey",
     "imdbId": "tt33764258",
@@ -1732,8 +1790,8 @@
   },
   {
     "firstScreeningAt": "2026-09-05T16:10:00+02:00",
-    "id": "movie-pet-svestek-2026",
-    "title": "Pět švestek",
+    "id": "movie-pet-svestek",
+    "title": "PĚT ŠVESTEK",
     "releaseYear": "2026",
     "originalTitle": "Pět švestek",
     "imdbId": "tt41126967",
@@ -1835,7 +1893,7 @@
   {
     "firstScreeningAt": "2026-09-04T20:30:00+02:00",
     "id": "movie-pozvanie",
-    "title": "Pozvanie",
+    "title": "POZVANIE",
     "releaseYear": "2026",
     "originalTitle": "The Invite",
     "imdbId": "tt14173636",
@@ -2145,6 +2203,15 @@
     "tmdbId": 1427540
   },
   {
+    "firstScreeningAt": "2027-01-03T20:00:00+01:00",
+    "id": "movie-smrt-robina-hooda",
+    "title": "SMRŤ ROBINA HOODA",
+    "releaseYear": "2026",
+    "originalTitle": "The Death of the Robin Hood",
+    "imdbId": "tt32273171",
+    "tmdbId": 1284465
+  },
+  {
     "firstScreeningAt": "2026-11-23T18:20:00+01:00",
     "id": "movie-smutok-digitalne-kino",
     "title": "Smútok | Digitálne kino",
@@ -2230,6 +2297,15 @@
     "imdbId": "tt0118694"
   },
   {
+    "firstScreeningAt": "2027-01-02T20:30:00+01:00",
+    "id": "movie-sukromny-zivot",
+    "title": "SÚKROMNÝ ŽIVOT",
+    "releaseYear": "2025",
+    "originalTitle": "Vie privée",
+    "imdbId": "tt33852162",
+    "tmdbId": 1290432
+  },
+  {
     "firstScreeningAt": "2026-12-06T13:30:00.000Z",
     "id": "movie-sv-mikulas-a-strateny-list",
     "title": "Sv. Mikuláš a stratený list"
@@ -2292,6 +2368,14 @@
     "originalTitle": "Za sreću je potrebno troje",
     "imdbId": "tt0090360",
     "tmdbId": 285094
+  },
+  {
+    "firstScreeningAt": "2027-01-13T16:30:00.000Z",
+    "id": "movie-stastny-novy-rok-3",
+    "title": "Šťastný nový rok 3",
+    "releaseYear": "2027",
+    "originalTitle": "Šťastný Nový rok 3",
+    "tmdbId": 1855118
   },
   {
     "firstScreeningAt": "2026-09-04T12:00:00+02:00",
@@ -2389,6 +2473,15 @@
     "originalTitle": "Tony",
     "imdbId": "tt33095251",
     "tmdbId": 1329016
+  },
+  {
+    "firstScreeningAt": "2027-01-04T13:00:00+01:00",
+    "id": "movie-tove",
+    "title": "TOVE",
+    "releaseYear": "2020",
+    "originalTitle": "Tove",
+    "imdbId": "tt11007444",
+    "tmdbId": 608232
   },
   {
     "firstScreeningAt": "2026-09-04T12:20:00+02:00",
@@ -2577,7 +2670,7 @@
     "tmdbId": 441130
   },
   {
-    "firstScreeningAt": "2027-01-15T18:00:00.000Z",
+    "firstScreeningAt": "2027-01-07T18:45:00.000Z",
     "id": "movie-vlkolak",
     "title": "Vlkolak",
     "originalTitle": "Werwulf"
@@ -2631,6 +2724,11 @@
     "originalTitle": "Spa Weekend",
     "imdbId": "tt33305867",
     "tmdbId": 1341138
+  },
+  {
+    "firstScreeningAt": "2027-01-27T18:00:00.000Z",
+    "id": "movie-wetzler",
+    "title": "Wetzler"
   },
   {
     "firstScreeningAt": "2026-12-03T16:00:00.000Z",
