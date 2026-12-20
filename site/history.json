@@ -328,6 +328,13 @@
     "tmdbId": 5967
   },
   {
+    "firstScreeningAt": "2027-04-14T19:30:00+02:00",
+    "id": "movie-dejvicke-divadlo-vrazda-krale-gonzaga-priamy-prenos-2027",
+    "title": "Dejvické divadlo: Vražda krále Gonzaga´| Priamy prenos",
+    "releaseYear": "2027",
+    "originalTitle": "Dejvické divadlo: Vražda krále Gonzaga"
+  },
+  {
     "firstScreeningAt": "2026-12-08T20:00:00+01:00",
     "id": "movie-demoni-predpremiera-tyzden-ukrajinskeho-filmu-2026-2026",
     "title": "Démoni | predpremiéra | Týždeň ukrajinského filmu 2026",
@@ -345,8 +352,8 @@
   },
   {
     "firstScreeningAt": "2026-09-11T15:00:00.000Z",
-    "id": "movie-dievca-v-oblakoch-2026",
-    "title": "DIEVČA V OBLAKOCH",
+    "id": "movie-dievca-v-oblakoch",
+    "title": "Dievča v oblakoch",
     "releaseYear": "2026",
     "originalTitle": "La fille dans les nuages",
     "imdbId": "tt20259240",
@@ -526,7 +533,7 @@
   {
     "firstScreeningAt": "2026-12-15T18:30:00.000Z",
     "id": "movie-duna-cast-tretia",
-    "title": "Duna: Časť tretia",
+    "title": "DUNA: ČASŤ TRETIA",
     "releaseYear": "2026",
     "originalTitle": "Dune: Part Three",
     "imdbId": "tt31378509",
@@ -717,6 +724,15 @@
     "originalTitle": "Hamnet",
     "imdbId": "tt14905854",
     "tmdbId": 858024
+  },
+  {
+    "firstScreeningAt": "2027-01-03T16:00:00+01:00",
+    "id": "movie-helmut-newton-nehanebna-krasa-pribehy-umenia-2020",
+    "title": "Helmut Newton: Nehanebná krása | Príbehy umenia",
+    "releaseYear": "2020",
+    "originalTitle": "Helmut Newton: The Bad and the Beautiful",
+    "imdbId": "tt10370644",
+    "tmdbId": 698369
   },
   {
     "firstScreeningAt": "2026-11-27T16:00:00.000Z",
@@ -1039,8 +1055,8 @@
   },
   {
     "firstScreeningAt": "2026-09-16T17:30:00.000Z",
-    "id": "movie-laska-diskusia-s-tvorcami-filmu-2026",
-    "title": "Láska | diskusia s tvorcami filmu",
+    "id": "movie-laska-2026",
+    "title": "Láska",
     "releaseYear": "2026",
     "originalTitle": "Láska"
   },
@@ -1395,14 +1411,16 @@
     "tmdbId": 1458914
   },
   {
-    "firstScreeningAt": "2026-12-09T18:00:00.000Z",
-    "id": "movie-mysli-ako-rys",
-    "title": "Mysli ako rys"
-  },
-  {
     "firstScreeningAt": "2026-11-27T18:30:00+01:00",
     "id": "movie-mysli-ako-rys-predpremiera",
     "title": "MYSLI AKO RYS (Predpremiéra)",
+    "releaseYear": "2026",
+    "originalTitle": "Think Like a Lynx"
+  },
+  {
+    "firstScreeningAt": "2026-12-09T18:00:00.000Z",
+    "id": "movie-mysli-ako-rys-predpremiera-2026",
+    "title": "Mysli ako rys | predpremiéra",
     "releaseYear": "2026",
     "originalTitle": "Think Like a Lynx"
   },
@@ -1713,8 +1731,8 @@
   },
   {
     "firstScreeningAt": "2026-12-17T18:30:00.000Z",
-    "id": "movie-papierovy-tiger-predpremiera-2026",
-    "title": "Papierový tiger | predpremiéra",
+    "id": "movie-papierovy-tiger",
+    "title": "Papierový tiger",
     "releaseYear": "2026",
     "originalTitle": "Paper Tiger",
     "imdbId": "tt34385689",
@@ -1808,8 +1826,8 @@
   },
   {
     "firstScreeningAt": "2026-11-26T13:30:00+01:00",
-    "id": "movie-pina",
-    "title": "PINA",
+    "id": "movie-pina-pribehy-umenia-2011",
+    "title": "Pina | Príbehy umenia",
     "releaseYear": "2011",
     "originalTitle": "Pina",
     "imdbId": "tt1440266",
@@ -1977,19 +1995,19 @@
     "tmdbId": 1545652
   },
   {
-    "firstScreeningAt": "2026-09-09T17:30:00+02:00",
-    "id": "movie-prisaham-ze-za-to-nemozem",
+    "firstScreeningAt": "2026-09-06T14:00:00.000Z",
+    "id": "movie-prisaham-ze-za-to-nemozem-2025",
     "title": "Prisahám, že za to nemôžem",
-    "releaseYear": "2026",
+    "releaseYear": "2025",
     "originalTitle": "I Swear",
     "imdbId": "tt31514146",
     "tmdbId": 1317149
   },
   {
-    "firstScreeningAt": "2026-09-06T14:00:00.000Z",
-    "id": "movie-prisaham-ze-za-to-nemozem-2025",
-    "title": "Prisahám, že za to nemôžem",
-    "releaseYear": "2025",
+    "firstScreeningAt": "2026-09-09T17:30:00+02:00",
+    "id": "movie-prisaham-ze-za-to-nemozem",
+    "title": "PRISAHÁM, ŽE ZA TO NEMÔŽEM",
+    "releaseYear": "2026",
     "originalTitle": "I Swear",
     "imdbId": "tt31514146",
     "tmdbId": 1317149
@@ -2670,10 +2688,13 @@
     "tmdbId": 441130
   },
   {
-    "firstScreeningAt": "2027-01-07T18:45:00.000Z",
-    "id": "movie-vlkolak",
+    "firstScreeningAt": "2027-01-07T18:00:00+01:00",
+    "id": "movie-vlkolak-2026",
     "title": "Vlkolak",
-    "originalTitle": "Werwulf"
+    "originalTitle": "Werwulf",
+    "releaseYear": "2026",
+    "imdbId": "tt35514120",
+    "tmdbId": 1421903
   },
   {
     "firstScreeningAt": "2026-11-20T20:45:00+01:00",
