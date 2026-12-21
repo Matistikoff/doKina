@@ -9,6 +9,15 @@
     "tmdbId": 871434
   },
   {
+    "firstScreeningAt": "2026-12-27T16:00:00+01:00",
+    "id": "movie-k4-vermeer-najvacsia-vystava-pribehy-umenia-2023",
+    "title": ">K4: Vermeer - najväčšia výstava | Príbehy umenia",
+    "releaseYear": "2023",
+    "originalTitle": "Vermeer - The Greatest Exhibition",
+    "imdbId": "tt27237290",
+    "tmdbId": 1035090
+  },
+  {
     "firstScreeningAt": "2026-10-10T17:00:00+02:00",
     "id": "movie-20-storocie-novecento-1976",
     "title": "20. storočie (Novecento)",
@@ -79,8 +88,8 @@
   },
   {
     "firstScreeningAt": "2026-12-18T16:00:00.000Z",
-    "id": "movie-angry-birds-vo-filme-3",
-    "title": "ANGRY BIRDS VO FILME 3",
+    "id": "movie-angry-birds-vo-filme-3-prazdniny-v-lumieri-2026",
+    "title": "Angry Birds vo filme 3 | Prázdniny v Lumièri",
     "releaseYear": "2026",
     "originalTitle": "The Angry Birds Movie 3",
     "imdbId": "tt32557122",
@@ -241,10 +250,10 @@
   },
   {
     "firstScreeningAt": "2026-12-04T19:00:00.000Z",
-    "id": "movie-bulvar",
-    "title": "BULVÁR",
+    "id": "movie-bulvar-2026",
+    "title": "Bulvár",
     "releaseYear": "2026",
-    "originalTitle": "Ink",
+    "originalTitle": "INK",
     "imdbId": "tt37967547",
     "tmdbId": 1532610
   },
@@ -436,6 +445,15 @@
     "id": "movie-domaca-uroda-milovnik-nie-bojovnik-2026",
     "title": "Domáca úroda: MILOVNÍK, NIE BOJOVNÍK",
     "releaseYear": "2026"
+  },
+  {
+    "firstScreeningAt": "2026-12-27T18:00:00+01:00",
+    "id": "movie-domovina-predpremiera-2026",
+    "title": "Domovina | predpremiéra",
+    "releaseYear": "2026",
+    "originalTitle": "Fatherland",
+    "imdbId": "tt37304295",
+    "tmdbId": 1437696
   },
   {
     "firstScreeningAt": "2027-01-18T19:30:00+01:00",
@@ -745,8 +763,8 @@
   },
   {
     "firstScreeningAt": "2026-09-11T16:10:00+02:00",
-    "id": "movie-hlavicka-junior-kino-2026",
-    "title": "Hlavička | Junior kino",
+    "id": "movie-hlavicka-2026",
+    "title": "Hlavička",
     "originalTitle": "Glavonja",
     "releaseYear": "2026",
     "imdbId": "tt33049085",
@@ -902,6 +920,15 @@
     "releaseYear": "2026"
   },
   {
+    "firstScreeningAt": "2026-12-28T17:20:00+01:00",
+    "id": "movie-kazdy-tyzden-sedem-dni-restaurovana-klasika-sk-pocta-e-grecner-1964",
+    "title": "Každý týždeň sedem dní | Reštaurovaná klasika SK | Pocta: E. Grečner",
+    "releaseYear": "1964",
+    "originalTitle": "Každý týždeň sedem dní",
+    "imdbId": "tt0240652",
+    "tmdbId": 553805
+  },
+  {
     "firstScreeningAt": "2026-12-01T10:15:00+01:00",
     "id": "movie-keby-sa-holuby-premenili-na-zlato-2026",
     "title": "Keby sa holuby premenili na zlato",
@@ -909,6 +936,15 @@
     "originalTitle": "Kdyby se holubi proměnili ve zlato",
     "imdbId": "tt39383477",
     "tmdbId": 1616833
+  },
+  {
+    "firstScreeningAt": "2026-12-26T11:30:00+01:00",
+    "id": "movie-ked-zivot-chuti-prazdniny-v-lumieri-za-3-2024",
+    "title": "Keď život chutí | Prázdniny v Lumièri za 3 €",
+    "releaseYear": "2024",
+    "originalTitle": "Living large",
+    "imdbId": "tt27850647",
+    "tmdbId": 947512
   },
   {
     "firstScreeningAt": "2026-12-03T20:30:00+01:00",
@@ -1063,7 +1099,7 @@
   {
     "firstScreeningAt": "2026-12-18T20:15:00+01:00",
     "id": "movie-laska-nebeska",
-    "title": "Láska nebeská",
+    "title": "LÁSKA NEBESKÁ",
     "releaseYear": "2003",
     "originalTitle": "Love Actually",
     "imdbId": "tt0314331",
@@ -1146,8 +1182,8 @@
   },
   {
     "firstScreeningAt": "2026-11-22T13:30:00.000Z",
-    "id": "movie-mala-amelia-predfilm-en-ten-tiky-2025",
-    "title": "Malá Amélia + predfilm En ten tiky!",
+    "id": "movie-mala-amelia-predfilm-en-ten-tiky-prazdniny-v-lumieri-2025",
+    "title": "Malá Amélia + predfilm En ten tiky! | Prázdniny v Lumièri",
     "releaseYear": "2025",
     "originalTitle": "Amélie et la métaphysique des tubes",
     "imdbId": "tt29313285",
@@ -1333,6 +1369,24 @@
     "tmdbId": 527089
   },
   {
+    "firstScreeningAt": "2026-12-26T18:30:00+01:00",
+    "id": "movie-monty-python-a-svaty-gral-1975",
+    "title": "Monty Python a Svätý Grál",
+    "releaseYear": "1975",
+    "originalTitle": "Monty Python and The Holy Grail",
+    "imdbId": "tt0071853",
+    "tmdbId": 762
+  },
+  {
+    "firstScreeningAt": "2026-12-27T18:30:00+01:00",
+    "id": "movie-monty-python-zivot-briana-1979",
+    "title": "Monty Python: Život Briana",
+    "releaseYear": "1979",
+    "originalTitle": "Life of Brian",
+    "imdbId": "tt0079470",
+    "tmdbId": 583
+  },
+  {
     "firstScreeningAt": "2026-11-27T18:30:00+01:00",
     "id": "movie-moj-kral",
     "title": "MÔJ KRÁĽ",
@@ -1412,8 +1466,8 @@
   },
   {
     "firstScreeningAt": "2026-11-27T18:30:00+01:00",
-    "id": "movie-mysli-ako-rys-predpremiera",
-    "title": "MYSLI AKO RYS (Predpremiéra)",
+    "id": "movie-mysli-ako-rys-predpremiera-2026",
+    "title": "Mysli ako rys | predpremiéra",
     "releaseYear": "2026",
     "originalTitle": "Think Like a Lynx"
   },
@@ -1679,8 +1733,8 @@
   },
   {
     "firstScreeningAt": "2026-11-28T14:20:00+01:00",
-    "id": "movie-ovecka-shaun-vo-filme-prisera-z-mossy-bottom-prazdniny-v-lumieri-2026",
-    "title": "Ovečka Shaun vo filme: Príšera z Mossy Bottom | Prázdniny v Lumieri",
+    "id": "movie-ovecka-shaun-vo-filme-prisera-z-mossy-bottom-prazdniny-v-lumieri-za-3-2026",
+    "title": "Ovečka Shaun vo filme: Príšera z Mossy Bottom | Prázdniny v Lumièri za 3 €",
     "releaseYear": "2026",
     "originalTitle": "SHAUN THE SHEEP: THE BEAST OF MOSSY BOTTOM",
     "imdbId": "tt36841161",
@@ -1731,8 +1785,8 @@
   },
   {
     "firstScreeningAt": "2026-12-17T18:30:00.000Z",
-    "id": "movie-papierovy-tiger",
-    "title": "Papierový tiger",
+    "id": "movie-papierovy-tiger-predpremiera-2026",
+    "title": "Papierový tiger | predpremiéra",
     "releaseYear": "2026",
     "originalTitle": "Paper Tiger",
     "imdbId": "tt34385689",
@@ -2170,10 +2224,10 @@
   },
   {
     "firstScreeningAt": "2026-09-10T20:10:00+02:00",
-    "id": "movie-sex-a-smrt-v-kempe-miasma",
+    "id": "movie-sex-a-smrt-v-kempe-miasma-2026",
     "title": "Sex a smrť v kempe Miasma",
     "releaseYear": "2026",
-    "originalTitle": "Sex and Dead in Kemp Miasma",
+    "originalTitle": "Teenage Sex and Death at Camp Miasma",
     "imdbId": "tt35298123",
     "tmdbId": 1240889
   },
@@ -2484,6 +2538,15 @@
     "originalTitle": "Tom and Jerry: Forbidden Compass"
   },
   {
+    "firstScreeningAt": "2026-12-28T14:40:00+01:00",
+    "id": "movie-tonko-slavka-a-kuzelne-svetlo-prazdniny-v-lumieri-za-3-2023",
+    "title": "Tonko, Slávka a kúzelné svetlo | Prázdniny v Lumièri za 3 €",
+    "releaseYear": "2023",
+    "originalTitle": "Tonko, Slávka a kúzelné svetlo",
+    "imdbId": "tt14506102",
+    "tmdbId": 947650
+  },
+  {
     "firstScreeningAt": "2026-09-05T17:45:00.000Z",
     "id": "movie-tony",
     "title": "Tony",
@@ -2503,10 +2566,12 @@
   },
   {
     "firstScreeningAt": "2026-09-04T12:20:00+02:00",
-    "id": "movie-toy-story-5-pribeh-hraciek-2026",
-    "title": "Toy Story 5: Príbeh hračiek",
+    "id": "movie-toy-story-5-pribeh-hraciek-prazdniny-v-lumieri-za-3-dabing-2026",
+    "title": "Toy Story 5: Príbeh hračiek | Prázdniny v Lumièri za 3 € | dabing",
     "releaseYear": "2026",
-    "originalTitle": "Toy Story 5"
+    "originalTitle": "Toy Story 5",
+    "imdbId": "tt29355505",
+    "tmdbId": 1084244
   },
   {
     "firstScreeningAt": "2026-12-18T18:30:00+01:00",
@@ -2526,7 +2591,7 @@
   },
   {
     "firstScreeningAt": "2026-09-23T17:00:00.000Z",
-    "id": "movie-trpke-sviatky-2026",
+    "id": "movie-trpke-sviatky",
     "title": "Trpké sviatky",
     "releaseYear": "2026",
     "originalTitle": "Amarga Navidad",
@@ -2628,15 +2693,6 @@
     "originalTitle": "Verity",
     "imdbId": "tt32261958",
     "tmdbId": 1283515
-  },
-  {
-    "firstScreeningAt": "2026-12-27T16:00:00+01:00",
-    "id": "movie-vermeer-najvacsia-vystava-pribehy-umenia-2023",
-    "title": "Vermeer - najväčšia výstava | Príbehy umenia",
-    "releaseYear": "2023",
-    "originalTitle": "Vermeer - The Greatest Exhibition",
-    "imdbId": "tt27237290",
-    "tmdbId": 1035090
   },
   {
     "firstScreeningAt": "2026-12-13T20:00:00+01:00",
