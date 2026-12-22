@@ -120,6 +120,15 @@
     "tmdbId": 1729677
   },
   {
+    "firstScreeningAt": "2027-01-20T15:35:00+01:00",
+    "id": "movie-arru",
+    "title": "ÁRRU",
+    "releaseYear": "2026",
+    "originalTitle": "Árru",
+    "imdbId": "tt13975248",
+    "tmdbId": 1431677
+  },
+  {
     "firstScreeningAt": "2027-01-13T18:30:00.000Z",
     "id": "movie-artificial",
     "title": "Artificial"
@@ -214,6 +223,14 @@
     "releaseYear": "2026"
   },
   {
+    "firstScreeningAt": "2027-01-22T18:30:00+01:00",
+    "id": "movie-boj-za-gronsko",
+    "title": "BOJ ZA GRÓNSKO",
+    "releaseYear": "2020",
+    "originalTitle": "The Fight for Greenland",
+    "imdbId": "tt11874662"
+  },
+  {
     "firstScreeningAt": "2026-09-04T16:00:00+02:00",
     "id": "movie-bojovnik-2026",
     "title": "Bojovník",
@@ -305,11 +322,20 @@
   },
   {
     "firstScreeningAt": "2026-09-04T17:30:00+02:00",
-    "id": "movie-cudzinec",
-    "title": "CUDZINEC",
+    "id": "movie-cudzinec-2025",
+    "title": "Cudzinec",
     "releaseYear": "2025",
     "originalTitle": "L'Étranger",
     "imdbId": "tt36243564"
+  },
+  {
+    "firstScreeningAt": "2027-01-20T17:00:00+01:00",
+    "id": "movie-dance-club",
+    "title": "DANCE CLUB",
+    "releaseYear": "2025",
+    "originalTitle": "The Dance Club",
+    "imdbId": "tt33269715",
+    "tmdbId": 1505914
   },
   {
     "firstScreeningAt": "2026-12-14T19:15:00+01:00",
@@ -380,7 +406,7 @@
   {
     "firstScreeningAt": "2026-11-20T15:10:00+01:00",
     "id": "movie-divoky-kon-devat",
-    "title": "DIVOKÝ KÔŇ DEVÄŤ",
+    "title": "Divoký kôň deväť",
     "releaseYear": "2026",
     "originalTitle": "Wild Horse Nine",
     "imdbId": "tt15799564",
@@ -583,7 +609,7 @@
   },
   {
     "firstScreeningAt": "2026-11-21T14:15:00.000Z",
-    "id": "movie-ebenezer-vianocna-koleda-2026",
+    "id": "movie-ebenezer-vianocna-koleda",
     "title": "Ebenezer: Vianočná koleda",
     "releaseYear": "2026",
     "originalTitle": "Ebenezer: Christmas Carol",
@@ -780,6 +806,15 @@
     "tmdbId": 1361935
   },
   {
+    "firstScreeningAt": "2027-01-22T17:40:00+01:00",
+    "id": "movie-hrosia-laska",
+    "title": "HROŠIA LÁSKA",
+    "releaseYear": "2026",
+    "originalTitle": "Rakkautta ja virtahepoja",
+    "imdbId": "tt36999012",
+    "tmdbId": 1450473
+  },
+  {
     "firstScreeningAt": "2026-11-21T19:00:00+01:00",
     "id": "movie-hry-o-zivot-usvit-zrebovania",
     "title": "HRY O ŽIVOT: ÚSVIT ŽREBOVANIA",
@@ -796,6 +831,15 @@
     "originalTitle": "Chica Checa",
     "imdbId": "tt13665532",
     "tmdbId": 1339767
+  },
+  {
+    "firstScreeningAt": "2027-01-20T17:30:00+01:00",
+    "id": "movie-christiania",
+    "title": "CHRISTIANIA",
+    "releaseYear": "2026",
+    "originalTitle": "Christiania",
+    "imdbId": "tt39390610",
+    "tmdbId": 1587994
   },
   {
     "firstScreeningAt": "2026-09-14T19:30:00+02:00",
@@ -920,6 +964,12 @@
     "releaseYear": "2026"
   },
   {
+    "firstScreeningAt": "2027-01-18T19:00:00+01:00",
+    "id": "movie-kazde-pole-kazdu-fabriku",
+    "title": "Každé pole, každú fabriku",
+    "releaseYear": "2026"
+  },
+  {
     "firstScreeningAt": "2026-12-28T17:20:00+01:00",
     "id": "movie-kazdy-tyzden-sedem-dni-restaurovana-klasika-sk-pocta-e-grecner-1964",
     "title": "Každý týždeň sedem dní | Reštaurovaná klasika SK | Pocta: E. Grečner",
@@ -1011,6 +1061,15 @@
     "firstScreeningAt": "2026-12-20T15:00:00.000Z",
     "id": "movie-kralovsky-balet-luskacik",
     "title": "Kráľovský balet: Luskáčik"
+  },
+  {
+    "firstScreeningAt": "2027-01-20T15:00:00+01:00",
+    "id": "movie-krehka-laska",
+    "title": "KREHKÁ LÁSKA",
+    "releaseYear": "2024",
+    "originalTitle": "Einskonar Ást",
+    "imdbId": "tt29506136",
+    "tmdbId": 1254091
   },
   {
     "firstScreeningAt": "2026-09-11T18:20:00+02:00",
@@ -1208,7 +1267,7 @@
     "tmdbId": 1483625
   },
   {
-    "firstScreeningAt": "2027-01-21T16:30:00.000Z",
+    "firstScreeningAt": "2027-01-20T19:30:00+01:00",
     "id": "movie-mama-medvedica",
     "title": "Mama medvedica",
     "releaseYear": "2026",
@@ -1239,6 +1298,15 @@
     "id": "movie-max-a-lea",
     "title": "MAX A LEA",
     "originalTitle": "Max a Lea"
+  },
+  {
+    "firstScreeningAt": "2027-01-23T10:30:00+01:00",
+    "id": "movie-medvedi-princ",
+    "title": "MEDVEDÍ PRINC",
+    "releaseYear": "2024",
+    "originalTitle": "Kvitebjørn - Østenfor sol og vestenfor måne",
+    "imdbId": "tt31863738",
+    "tmdbId": 947674
   },
   {
     "firstScreeningAt": "2026-11-21T18:10:00+01:00",
@@ -1320,8 +1388,8 @@
   },
   {
     "firstScreeningAt": "2026-09-17T19:00:00+02:00",
-    "id": "movie-milovnik-nie-bojovnik",
-    "title": "MILOVNÍK, NIE BOJOVNÍK",
+    "id": "movie-milovnik-nie-bojovnik-2026",
+    "title": "Milovník, nie bojovník",
     "releaseYear": "2026",
     "originalTitle": "Milovník, nie bojovník",
     "imdbId": "tt43329650",
@@ -1367,6 +1435,15 @@
     "originalTitle": "Young Picasso",
     "imdbId": "tt9298612",
     "tmdbId": 527089
+  },
+  {
+    "firstScreeningAt": "2027-01-20T13:40:00+01:00",
+    "id": "movie-moja-prva-laska",
+    "title": "MOJA PRVÁ LÁSKA",
+    "releaseYear": "2025",
+    "originalTitle": "Min Første Kjærlighet",
+    "imdbId": "tt38896932",
+    "tmdbId": 1559455
   },
   {
     "firstScreeningAt": "2026-12-26T18:30:00+01:00",
@@ -1415,10 +1492,12 @@
   },
   {
     "firstScreeningAt": "2026-09-05T16:50:00+02:00",
-    "id": "movie-mumbo-jumbo-2026",
-    "title": "Mumbo Jumbo",
+    "id": "movie-mumbo-jumbo",
+    "title": "MUMBO JUMBO",
     "releaseYear": "2026",
-    "originalTitle": "Da Mumbo Jumbo blev kæmpestor"
+    "originalTitle": "Da Mumbo Jumbo blev kæmpestor",
+    "imdbId": "tt28942997",
+    "tmdbId": 1218067
   },
   {
     "firstScreeningAt": "2026-11-27T20:20:00+01:00",
@@ -1626,6 +1705,15 @@
     "tmdbId": 1720270
   },
   {
+    "firstScreeningAt": "2027-01-20T19:05:00+01:00",
+    "id": "movie-neznama-zena",
+    "title": "NEZNÁMA ŽENA",
+    "releaseYear": "2026",
+    "originalTitle": "Kvinde ukendt",
+    "imdbId": "tt34888026",
+    "tmdbId": 1511780
+  },
+  {
     "firstScreeningAt": "2026-12-03T17:15:00+01:00",
     "id": "movie-nieco-ako-rodina",
     "title": "NIEČO AKO RODINA",
@@ -1785,8 +1873,8 @@
   },
   {
     "firstScreeningAt": "2026-12-17T18:30:00.000Z",
-    "id": "movie-papierovy-tiger-predpremiera-2026",
-    "title": "Papierový tiger | predpremiéra",
+    "id": "movie-papierovy-tiger-2026",
+    "title": "Papierový tiger",
     "releaseYear": "2026",
     "originalTitle": "Paper Tiger",
     "imdbId": "tt34385689",
@@ -1914,6 +2002,15 @@
     "tmdbId": 1303613
   },
   {
+    "firstScreeningAt": "2027-01-23T13:55:00+01:00",
+    "id": "movie-pod-dohladom",
+    "title": "POD DOHĽADOM",
+    "releaseYear": "2026",
+    "originalTitle": "Arkipelag",
+    "imdbId": "tt36462731",
+    "tmdbId": 1461432
+  },
+  {
     "firstScreeningAt": "2026-12-10T18:00:00+01:00",
     "id": "movie-pomahat-a-chranit-stories-from-ireland-2011",
     "title": "Pomáhať a chrániť | Stories from Ireland",
@@ -2038,6 +2135,15 @@
     "id": "movie-pripad-hrasok",
     "title": "PRÍPAD HRÁŠOK",
     "originalTitle": "Prípad hrášok"
+  },
+  {
+    "firstScreeningAt": "2027-01-21T16:45:00+01:00",
+    "id": "movie-priprav-svoje-srdce",
+    "title": "PRIPRAV SVOJE SRDCE",
+    "releaseYear": "2026",
+    "originalTitle": "Gör hjärtat hårt",
+    "imdbId": "tt29010951",
+    "tmdbId": 1432701
   },
   {
     "firstScreeningAt": "2026-11-21T15:20:00+01:00",
@@ -2378,6 +2484,14 @@
     "tmdbId": 1290432
   },
   {
+    "firstScreeningAt": "2027-01-20T13:10:00+01:00",
+    "id": "movie-sume-zvuk-revolucie",
+    "title": "SUMÉ: ZVUK REVOLÚCIE",
+    "releaseYear": "2014",
+    "originalTitle": "Mumisitsinerup Nipaa",
+    "imdbId": "tt4161056"
+  },
+  {
     "firstScreeningAt": "2026-12-06T13:30:00.000Z",
     "id": "movie-sv-mikulas-a-strateny-list",
     "title": "Sv. Mikuláš a stratený list"
@@ -2390,6 +2504,17 @@
     "originalTitle": "Holy mountain",
     "imdbId": "tt0071615",
     "tmdbId": 8327
+  },
+  {
+    "firstScreeningAt": "2027-01-09T16:45:00.000Z",
+    "id": "movie-svet-podla-muchu",
+    "title": "Svet podľa Muchu"
+  },
+  {
+    "firstScreeningAt": "2027-01-20T19:00:00+01:00",
+    "id": "movie-svetlo-nadeje",
+    "title": "Svetlo nádeje",
+    "releaseYear": "2026"
   },
   {
     "firstScreeningAt": "2026-12-29T15:00:00+01:00",
@@ -2450,6 +2575,13 @@
     "tmdbId": 1855118
   },
   {
+    "firstScreeningAt": "2027-01-23T10:30:00+01:00",
+    "id": "movie-strik-kino-dance-club",
+    "title": "ŠTRIK KINO + DANCE CLUB",
+    "releaseYear": "2026",
+    "originalTitle": "The Dance Club"
+  },
+  {
     "firstScreeningAt": "2026-09-04T12:00:00+02:00",
     "id": "movie-tajomstvo-dzungle",
     "title": "TAJOMSTVO DŽUNGLE",
@@ -2494,6 +2626,12 @@
     "tmdbId": 451474
   },
   {
+    "firstScreeningAt": "2027-01-27T19:00:00+01:00",
+    "id": "movie-there-is-no-place-like-home-video-keeping-mum",
+    "title": "There is no place like home video: Keeping Mum",
+    "releaseYear": "2023"
+  },
+  {
     "firstScreeningAt": "2026-12-16T19:00:00+01:00",
     "id": "movie-there-is-no-place-like-home-video-the-super-8-years",
     "title": "There is no place like home video: The Super 8 Years",
@@ -2536,6 +2674,15 @@
     "title": "Tom a Jerry: Magický kompas",
     "releaseYear": "2025",
     "originalTitle": "Tom and Jerry: Forbidden Compass"
+  },
+  {
+    "firstScreeningAt": "2027-01-29T19:00:00+01:00",
+    "id": "movie-toni-a-jej-rodina",
+    "title": "TONI A JEJ RODINA",
+    "releaseYear": "2023",
+    "originalTitle": "Toni, en famille",
+    "imdbId": "tt23856264",
+    "tmdbId": 989224
   },
   {
     "firstScreeningAt": "2026-12-28T14:40:00+01:00",
@@ -2657,8 +2804,8 @@
   },
   {
     "firstScreeningAt": "2026-09-24T17:30:00.000Z",
-    "id": "movie-v-srdci-divociny-2026",
-    "title": "V SRDCI DIVOČINY",
+    "id": "movie-v-srdci-divociny",
+    "title": "V srdci divočiny",
     "releaseYear": "2026",
     "originalTitle": "Heart of the Beast",
     "imdbId": "tt7526136",
@@ -2700,6 +2847,15 @@
     "title": "Vesna | Týždeň ukrajinského filmu 2026",
     "releaseYear": "2026",
     "originalTitle": "Vesna"
+  },
+  {
+    "firstScreeningAt": "2027-01-21T19:00:00+01:00",
+    "id": "movie-vevericka",
+    "title": "VEVERIČKA",
+    "releaseYear": "2026",
+    "originalTitle": "Orava",
+    "imdbId": "tt34566800",
+    "tmdbId": 683367
   },
   {
     "firstScreeningAt": "2026-11-22T20:30:00+01:00",
@@ -2744,7 +2900,7 @@
     "tmdbId": 441130
   },
   {
-    "firstScreeningAt": "2027-01-07T18:00:00+01:00",
+    "firstScreeningAt": "2027-01-07T17:50:00+01:00",
     "id": "movie-vlkolak-2026",
     "title": "Vlkolak",
     "originalTitle": "Werwulf",
@@ -2804,8 +2960,10 @@
   },
   {
     "firstScreeningAt": "2027-01-27T18:00:00.000Z",
-    "id": "movie-wetzler",
-    "title": "Wetzler"
+    "id": "movie-wetzler-diskusia-s-reziserom-denisom-dobrovodom-a-producentkou-silviou-panakovou",
+    "title": "WETZLER + DISKUSIA S REŽISÉROM DENISOM DOBROVODOM A PRODUCENTKOU SILVIOU PANÁKOVOU",
+    "releaseYear": "2026",
+    "originalTitle": "Wetzler"
   },
   {
     "firstScreeningAt": "2026-12-03T16:00:00.000Z",
@@ -2919,6 +3077,13 @@
     "originalTitle": "Zmluva s diablom",
     "imdbId": "tt0062525",
     "tmdbId": 46861
+  },
+  {
+    "firstScreeningAt": "2027-01-03T18:00:00+01:00",
+    "id": "movie-znenazdania-predpremiera-2026",
+    "title": "Znenazdania | predpremiéra",
+    "releaseYear": "2026",
+    "originalTitle": "Kjú ni guai ga waruku naru"
   },
   {
     "firstScreeningAt": "2026-11-21T20:20:00+01:00",
