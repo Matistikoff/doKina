@@ -61,6 +61,15 @@
     "tmdbId": 965150
   },
   {
+    "firstScreeningAt": "2027-01-02T16:30:00+01:00",
+    "id": "movie-ahoj-frida-prazdniny-v-lumieri-2024",
+    "title": "Ahoj, Frida | Prázdniny v Lumieri",
+    "releaseYear": "2024",
+    "originalTitle": "Hola Frida",
+    "imdbId": "tt35683445",
+    "tmdbId": 1245399
+  },
+  {
     "firstScreeningAt": "2026-12-02T18:20:00+01:00",
     "id": "movie-ako-by-sa-vam-to-pacilo-1983",
     "title": "Ako by sa vám to páčilo?",
@@ -122,7 +131,7 @@
   {
     "firstScreeningAt": "2027-01-20T15:35:00+01:00",
     "id": "movie-arru",
-    "title": "ÁRRU",
+    "title": "Árru",
     "releaseYear": "2026",
     "originalTitle": "Árru",
     "imdbId": "tt13975248",
@@ -331,7 +340,7 @@
   {
     "firstScreeningAt": "2027-01-20T17:00:00+01:00",
     "id": "movie-dance-club",
-    "title": "DANCE CLUB",
+    "title": "Dance Club",
     "releaseYear": "2025",
     "originalTitle": "The Dance Club",
     "imdbId": "tt33269715",
@@ -395,6 +404,15 @@
     "tmdbId": 1151265
   },
   {
+    "firstScreeningAt": "2027-01-06T14:00:00+01:00",
+    "id": "movie-digger-2026",
+    "title": "Digger",
+    "releaseYear": "2026",
+    "originalTitle": "Digger",
+    "imdbId": "tt31450459",
+    "tmdbId": 1248832
+  },
+  {
     "firstScreeningAt": "2026-09-07T13:00:00+02:00",
     "id": "movie-divoch",
     "title": "DIVOCH",
@@ -406,7 +424,7 @@
   {
     "firstScreeningAt": "2026-11-20T15:10:00+01:00",
     "id": "movie-divoky-kon-devat",
-    "title": "Divoký kôň deväť",
+    "title": "DIVOKÝ KÔŇ DEVÄŤ",
     "releaseYear": "2026",
     "originalTitle": "Wild Horse Nine",
     "imdbId": "tt15799564",
@@ -487,7 +505,8 @@
     "title": "Donnie Darko",
     "releaseYear": "2001",
     "originalTitle": "Donnie Darko",
-    "imdbId": "tt0246578"
+    "imdbId": "tt0246578",
+    "tmdbId": 141
   },
   {
     "firstScreeningAt": "2026-12-01T19:00:00+01:00",
@@ -808,16 +827,16 @@
   {
     "firstScreeningAt": "2027-01-22T17:40:00+01:00",
     "id": "movie-hrosia-laska",
-    "title": "HROŠIA LÁSKA",
+    "title": "Hrošia láska",
     "releaseYear": "2026",
-    "originalTitle": "Rakkautta ja virtahepoja",
+    "originalTitle": "Hippo Love",
     "imdbId": "tt36999012",
     "tmdbId": 1450473
   },
   {
     "firstScreeningAt": "2026-11-21T19:00:00+01:00",
-    "id": "movie-hry-o-zivot-usvit-zrebovania",
-    "title": "HRY O ŽIVOT: ÚSVIT ŽREBOVANIA",
+    "id": "movie-hry-o-zivot-usvit-zrebovania-2026",
+    "title": "Hry o život: Úsvit žrebovania",
     "releaseYear": "2026",
     "originalTitle": "The Hunger Games: Sunrise on the Reaping",
     "imdbId": "tt32558705",
@@ -835,7 +854,7 @@
   {
     "firstScreeningAt": "2027-01-20T17:30:00+01:00",
     "id": "movie-christiania",
-    "title": "CHRISTIANIA",
+    "title": "Christiania",
     "releaseYear": "2026",
     "originalTitle": "Christiania",
     "imdbId": "tt39390610",
@@ -949,13 +968,27 @@
     "imdbId": "tt36955518"
   },
   {
-    "firstScreeningAt": "2027-01-03T10:00:00+01:00",
+    "firstScreeningAt": "2026-12-31T13:00:00+01:00",
     "id": "movie-jumanji-otvorena-hra",
     "title": "JUMANJI: OTVORENÁ HRA",
     "releaseYear": "2026",
     "originalTitle": "Jumanji: Open World",
     "imdbId": "tt26735127",
     "tmdbId": 1260649
+  },
+  {
+    "firstScreeningAt": "2027-01-03T18:20:00+01:00",
+    "id": "movie-kacacia-polievka-1933",
+    "title": "Kačacia polievka",
+    "releaseYear": "1933",
+    "originalTitle": "Duck Soup",
+    "imdbId": "tt0023969",
+    "tmdbId": 3063
+  },
+  {
+    "firstScreeningAt": "2026-12-29T14:50:00+01:00",
+    "id": "movie-kamenakovci",
+    "title": "KAMEŇÁKOVCI"
   },
   {
     "firstScreeningAt": "2026-09-05T17:00:00+02:00",
@@ -1004,6 +1037,12 @@
     "originalTitle": "Kino Debut 2026"
   },
   {
+    "firstScreeningAt": "2027-01-07T18:00:00+01:00",
+    "id": "movie-kino-naslepo-xi",
+    "title": "Kino naslepo XI",
+    "originalTitle": "Kino naslepo XI"
+  },
+  {
     "firstScreeningAt": "2026-12-18T18:20:00+01:00",
     "id": "movie-kino-raj-1988",
     "title": "Kino Raj",
@@ -1019,7 +1058,7 @@
   },
   {
     "firstScreeningAt": "2026-11-21T10:30:00+01:00",
-    "id": "movie-kocur-v-klobuku",
+    "id": "movie-kocur-v-klobuku-2026",
     "title": "KOCÚR V KLOBÚKU",
     "releaseYear": "2026",
     "originalTitle": "The Cat in the Hat",
@@ -1065,9 +1104,9 @@
   {
     "firstScreeningAt": "2027-01-20T15:00:00+01:00",
     "id": "movie-krehka-laska",
-    "title": "KREHKÁ LÁSKA",
+    "title": "Krehká láska",
     "releaseYear": "2024",
-    "originalTitle": "Einskonar Ást",
+    "originalTitle": "Skinny Love",
     "imdbId": "tt29506136",
     "tmdbId": 1254091
   },
@@ -1300,7 +1339,7 @@
     "originalTitle": "Max a Lea"
   },
   {
-    "firstScreeningAt": "2027-01-23T10:30:00+01:00",
+    "firstScreeningAt": "2027-01-03T14:50:00+01:00",
     "id": "movie-medvedi-princ",
     "title": "MEDVEDÍ PRINC",
     "releaseYear": "2024",
@@ -1439,9 +1478,9 @@
   {
     "firstScreeningAt": "2027-01-20T13:40:00+01:00",
     "id": "movie-moja-prva-laska",
-    "title": "MOJA PRVÁ LÁSKA",
+    "title": "Moja prvá láska",
     "releaseYear": "2025",
-    "originalTitle": "Min Første Kjærlighet",
+    "originalTitle": "My First Love",
     "imdbId": "tt38896932",
     "tmdbId": 1559455
   },
@@ -1453,6 +1492,15 @@
     "originalTitle": "Monty Python and The Holy Grail",
     "imdbId": "tt0071853",
     "tmdbId": 762
+  },
+  {
+    "firstScreeningAt": "2027-01-02T18:20:00+01:00",
+    "id": "movie-monty-python-zmysel-zivota-1983",
+    "title": "Monty Python: Zmysel života",
+    "releaseYear": "1983",
+    "originalTitle": "Monty Python's The Meaning of Life",
+    "imdbId": "tt0085959",
+    "tmdbId": 4543
   },
   {
     "firstScreeningAt": "2026-12-27T18:30:00+01:00",
@@ -1544,16 +1592,21 @@
     "tmdbId": 1458914
   },
   {
-    "firstScreeningAt": "2026-11-27T18:30:00+01:00",
+    "firstScreeningAt": "2027-01-07T17:00:00.000Z",
+    "id": "movie-mysli-ako-rys",
+    "title": "Mysli ako rys"
+  },
+  {
+    "firstScreeningAt": "2026-12-09T18:00:00.000Z",
     "id": "movie-mysli-ako-rys-predpremiera-2026",
     "title": "Mysli ako rys | predpremiéra",
     "releaseYear": "2026",
     "originalTitle": "Think Like a Lynx"
   },
   {
-    "firstScreeningAt": "2026-12-09T18:00:00.000Z",
-    "id": "movie-mysli-ako-rys-predpremiera-2026",
-    "title": "Mysli ako rys | predpremiéra",
+    "firstScreeningAt": "2026-11-27T18:30:00+01:00",
+    "id": "movie-mysli-ako-rys-predpremiera-prazdniny-v-lumieri-2026",
+    "title": "Mysli ako rys | predpremiéra | Prázdniny v Lumieri",
     "releaseYear": "2026",
     "originalTitle": "Think Like a Lynx"
   },
@@ -1707,9 +1760,9 @@
   {
     "firstScreeningAt": "2027-01-20T19:05:00+01:00",
     "id": "movie-neznama-zena",
-    "title": "NEZNÁMA ŽENA",
+    "title": "Neznáma žena",
     "releaseYear": "2026",
-    "originalTitle": "Kvinde ukendt",
+    "originalTitle": "Woman Unknown",
     "imdbId": "tt34888026",
     "tmdbId": 1511780
   },
@@ -2139,9 +2192,9 @@
   {
     "firstScreeningAt": "2027-01-21T16:45:00+01:00",
     "id": "movie-priprav-svoje-srdce",
-    "title": "PRIPRAV SVOJE SRDCE",
+    "title": "Priprav svoje srdce",
     "releaseYear": "2026",
-    "originalTitle": "Gör hjärtat hårt",
+    "originalTitle": "Brace Your Heart",
     "imdbId": "tt29010951",
     "tmdbId": 1432701
   },
@@ -2314,8 +2367,8 @@
   },
   {
     "firstScreeningAt": "2026-11-20T15:15:00.000Z",
-    "id": "movie-santova-carovna-dielna",
-    "title": "Santova čarovná dielňa",
+    "id": "movie-santova-carovna-dielna-2026",
+    "title": "SANTOVA ČAROVNÁ DIELŇA",
     "releaseYear": "2026",
     "originalTitle": "Santa’s Workshop",
     "imdbId": "tt41475646",
@@ -2381,7 +2434,7 @@
     "tmdbId": 1427540
   },
   {
-    "firstScreeningAt": "2027-01-03T20:00:00+01:00",
+    "firstScreeningAt": "2027-01-02T20:10:00+01:00",
     "id": "movie-smrt-robina-hooda",
     "title": "SMRŤ ROBINA HOODA",
     "releaseYear": "2026",
@@ -2851,9 +2904,9 @@
   {
     "firstScreeningAt": "2027-01-21T19:00:00+01:00",
     "id": "movie-vevericka",
-    "title": "VEVERIČKA",
+    "title": "Veverička",
     "releaseYear": "2026",
-    "originalTitle": "Orava",
+    "originalTitle": "The Squirrel",
     "imdbId": "tt34566800",
     "tmdbId": 683367
   },
@@ -2967,8 +3020,8 @@
   },
   {
     "firstScreeningAt": "2026-12-03T16:00:00.000Z",
-    "id": "movie-wildwood-tajomstvo-zakazaneho-lesa-2026",
-    "title": "Wildwood: Tajomstvo zakázaného lesa",
+    "id": "movie-wildwood-tajomstvo-zakazaneho-lesa-titulky-2026",
+    "title": "Wildwood: Tajomstvo zakázaného lesa (titulky)",
     "releaseYear": "2026",
     "originalTitle": "Wildwood",
     "imdbId": "tt2056785",
@@ -2976,7 +3029,7 @@
   },
   {
     "firstScreeningAt": "2026-11-24T20:30:00+01:00",
-    "id": "movie-wirbel",
+    "id": "movie-wirbel-2026",
     "title": "Wirbel",
     "releaseYear": "2026",
     "originalTitle": "Wirbel",
