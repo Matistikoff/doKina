@@ -139,8 +139,12 @@
   },
   {
     "firstScreeningAt": "2027-01-13T18:30:00.000Z",
-    "id": "movie-artificial",
-    "title": "Artificial"
+    "id": "movie-artificial-2026",
+    "title": "ARTIFICIAL",
+    "releaseYear": "2026",
+    "originalTitle": "Artificial",
+    "imdbId": "tt37171180",
+    "tmdbId": 1492198
   },
   {
     "firstScreeningAt": "2026-11-28T14:30:00.000Z",
@@ -162,9 +166,12 @@
   },
   {
     "firstScreeningAt": "2026-12-16T18:15:00.000Z",
-    "id": "movie-avengers-zrod-doctora-dooma-2026",
-    "title": "Avengers: Zrod Doctora Dooma",
-    "releaseYear": "2026"
+    "id": "movie-avengers-zrod-doctora-dooma",
+    "title": "AVENGERS: ZROD DOCTORA DOOMA",
+    "releaseYear": "2026",
+    "originalTitle": "Avengers: Zrod Doctora Dooma",
+    "imdbId": "tt21357150",
+    "tmdbId": 1003596
   },
   {
     "firstScreeningAt": "2026-12-16T18:30:00+01:00",
@@ -200,9 +207,12 @@
   },
   {
     "firstScreeningAt": "2027-01-29T18:00:00.000Z",
-    "id": "movie-bedari",
-    "title": "Bedári",
-    "originalTitle": "Les Misérables"
+    "id": "movie-bedari-2026",
+    "title": "BEDÁRI",
+    "originalTitle": "Les Misérables",
+    "releaseYear": "2026",
+    "imdbId": "tt35518109",
+    "tmdbId": 1241803
   },
   {
     "firstScreeningAt": "2026-12-03T19:05:00+01:00",
@@ -386,6 +396,12 @@
     "originalTitle": "Demony"
   },
   {
+    "firstScreeningAt": "2027-01-15T19:00:00+01:00",
+    "id": "movie-deti-krvi-a-kosti-2027",
+    "title": "DETI KRVI A KOSTÍ",
+    "releaseYear": "2027"
+  },
+  {
     "firstScreeningAt": "2026-09-10T15:00:00.000Z",
     "id": "movie-diabol-nosi-pradu-2",
     "title": "DIABOL NOSÍ PRADU 2",
@@ -489,6 +505,14 @@
     "id": "movie-domaca-uroda-milovnik-nie-bojovnik-2026",
     "title": "Domáca úroda: MILOVNÍK, NIE BOJOVNÍK",
     "releaseYear": "2026"
+  },
+  {
+    "firstScreeningAt": "2027-01-13T16:30:00.000Z",
+    "id": "movie-domaca-uroda-stastny-novy-rok-3-2027",
+    "title": "Domáca úroda: ŠŤASTNÝ NOVÝ ROK 3",
+    "releaseYear": "2027",
+    "originalTitle": "Šťastný Nový rok 3",
+    "tmdbId": 1855118
   },
   {
     "firstScreeningAt": "2026-12-27T18:00:00+01:00",
@@ -807,6 +831,15 @@
     "tmdbId": 1538497
   },
   {
+    "firstScreeningAt": "2027-01-19T20:00:00+01:00",
+    "id": "movie-heysel-85-2026",
+    "title": "HEYSEL 85",
+    "releaseYear": "2026",
+    "originalTitle": "Heysel 85",
+    "imdbId": "tt30135000",
+    "tmdbId": 1447885
+  },
+  {
     "firstScreeningAt": "2026-09-11T16:10:00+02:00",
     "id": "movie-hlavicka-2026",
     "title": "Hlavička",
@@ -988,7 +1021,11 @@
   {
     "firstScreeningAt": "2026-12-29T14:50:00+01:00",
     "id": "movie-kamenakovci",
-    "title": "KAMEŇÁKOVCI"
+    "title": "KAMEŇÁKOVCI",
+    "releaseYear": "2026",
+    "originalTitle": "Rock Bottom",
+    "imdbId": "tt39399214",
+    "tmdbId": 1548369
   },
   {
     "firstScreeningAt": "2026-09-05T17:00:00+02:00",
@@ -1156,6 +1193,15 @@
     "originalTitle": "Kvír život a aktivizmus v 90. rokoch"
   },
   {
+    "firstScreeningAt": "2027-01-12T20:00:00+01:00",
+    "id": "movie-kyvadlo-2026",
+    "title": "KYVADLO",
+    "releaseYear": "2026",
+    "originalTitle": "Pendulum",
+    "imdbId": "tt34378250",
+    "tmdbId": 1380163
+  },
+  {
     "firstScreeningAt": "2026-11-22T17:30:00+01:00",
     "id": "movie-la-bola-negra-predpremiera-2026",
     "title": "La bola negra | predpremiéra",
@@ -1179,6 +1225,14 @@
     "title": "Labková patrola: Dinosaurí film",
     "releaseYear": "2026",
     "originalTitle": "Paw Patrol: The Dino Movie"
+  },
+  {
+    "firstScreeningAt": "2027-01-09T17:00:00+01:00",
+    "id": "movie-lajna-konecne-film-2027",
+    "title": "LAJNA: KONEČNE FILM!!",
+    "releaseYear": "2027",
+    "originalTitle": "Lajna – konečně film!",
+    "tmdbId": 1664241
   },
   {
     "firstScreeningAt": "2026-09-16T17:30:00.000Z",
@@ -1592,9 +1646,11 @@
     "tmdbId": 1458914
   },
   {
-    "firstScreeningAt": "2027-01-07T17:00:00.000Z",
-    "id": "movie-mysli-ako-rys",
-    "title": "Mysli ako rys"
+    "firstScreeningAt": "2026-12-27T16:10:00+01:00",
+    "id": "movie-mysli-ako-rys-predpremiera-2026",
+    "title": "Mysli ako rys | predpremiéra",
+    "releaseYear": "2026",
+    "originalTitle": "Think Like a Lynx"
   },
   {
     "firstScreeningAt": "2026-12-09T18:00:00.000Z",
@@ -1732,8 +1788,9 @@
   },
   {
     "firstScreeningAt": "2027-01-08T16:00:00.000Z",
-    "id": "movie-neskrotne-princezne",
-    "title": "Neskrotné princezné"
+    "id": "movie-neskrotne-princezne-2026",
+    "title": "NESKROTNÉ PRINCEZNÉ",
+    "releaseYear": "2026"
   },
   {
     "firstScreeningAt": "2026-09-14T13:30:00+02:00",
@@ -2064,6 +2121,14 @@
     "tmdbId": 1461432
   },
   {
+    "firstScreeningAt": "2027-01-28T19:00:00+01:00",
+    "id": "movie-pod-snezkou-2026",
+    "title": "POD SNĚŽKOU",
+    "releaseYear": "2026",
+    "originalTitle": "Pod Sněžkou",
+    "tmdbId": 1777958
+  },
+  {
     "firstScreeningAt": "2026-12-10T18:00:00+01:00",
     "id": "movie-pomahat-a-chranit-stories-from-ireland-2011",
     "title": "Pomáhať a chrániť | Stories from Ireland",
@@ -2370,9 +2435,39 @@
     "id": "movie-santova-carovna-dielna-2026",
     "title": "SANTOVA ČAROVNÁ DIELŇA",
     "releaseYear": "2026",
-    "originalTitle": "Santa’s Workshop",
+    "originalTitle": "Santa's Workshop",
     "imdbId": "tt41475646",
     "tmdbId": 1578318
+  },
+  {
+    "firstScreeningAt": "2027-01-21T19:00:00+01:00",
+    "id": "movie-scandi-mama-medvedica-2026",
+    "title": "SCANDI: MAMA MEDVEDICA",
+    "releaseYear": "2026"
+  },
+  {
+    "firstScreeningAt": "2027-01-24T19:00:00+01:00",
+    "id": "movie-scandi-neznama-zena-2026",
+    "title": "SCANDI: NEZNÁMA ŽENA",
+    "releaseYear": "2026"
+  },
+  {
+    "firstScreeningAt": "2027-01-27T19:00:00+01:00",
+    "id": "movie-scandi-priprav-svoje-srdce-2026",
+    "title": "SCANDI: PRIPRAV SVOJE SRDCE",
+    "releaseYear": "2026"
+  },
+  {
+    "firstScreeningAt": "2027-01-24T17:00:00+01:00",
+    "id": "movie-scandi-sume-zvuk-revolucie-2014",
+    "title": "SCANDI: SUMÉ: ZVUK REVOLÚCIE",
+    "releaseYear": "2014"
+  },
+  {
+    "firstScreeningAt": "2027-01-26T20:00:00+01:00",
+    "id": "movie-scandi-vevericka-2026",
+    "title": "SCANDI: VEVERIČKA",
+    "releaseYear": "2026"
   },
   {
     "firstScreeningAt": "2026-11-24T18:10:00+01:00",
@@ -2545,6 +2640,12 @@
     "imdbId": "tt4161056"
   },
   {
+    "firstScreeningAt": "2027-01-24T15:00:00+01:00",
+    "id": "movie-superthings-vo-filme-2026",
+    "title": "SUPERTHINGS VO FILME",
+    "releaseYear": "2026"
+  },
+  {
     "firstScreeningAt": "2026-12-06T13:30:00.000Z",
     "id": "movie-sv-mikulas-a-strateny-list",
     "title": "Sv. Mikuláš a stratený list"
@@ -2618,14 +2719,6 @@
     "originalTitle": "Za sreću je potrebno troje",
     "imdbId": "tt0090360",
     "tmdbId": 285094
-  },
-  {
-    "firstScreeningAt": "2027-01-13T16:30:00.000Z",
-    "id": "movie-stastny-novy-rok-3",
-    "title": "Šťastný nový rok 3",
-    "releaseYear": "2027",
-    "originalTitle": "Šťastný Nový rok 3",
-    "tmdbId": 1855118
   },
   {
     "firstScreeningAt": "2027-01-23T10:30:00+01:00",
