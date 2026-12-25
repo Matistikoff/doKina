@@ -97,8 +97,8 @@
   },
   {
     "firstScreeningAt": "2026-12-18T16:00:00.000Z",
-    "id": "movie-angry-birds-vo-filme-3-prazdniny-v-lumieri-2026",
-    "title": "Angry Birds vo filme 3 | Prázdniny v Lumièri",
+    "id": "movie-angry-birds-vo-filme-3",
+    "title": "ANGRY BIRDS VO FILME 3",
     "releaseYear": "2026",
     "originalTitle": "The Angry Birds Movie 3",
     "imdbId": "tt32557122",
@@ -166,10 +166,10 @@
   },
   {
     "firstScreeningAt": "2026-12-16T18:15:00.000Z",
-    "id": "movie-avengers-zrod-doctora-dooma",
-    "title": "AVENGERS: ZROD DOCTORA DOOMA",
+    "id": "movie-avengers-zrod-doktora-dooma",
+    "title": "AVENGERS: ZROD DOKTORA DOOMA",
     "releaseYear": "2026",
-    "originalTitle": "Avengers: Zrod Doctora Dooma",
+    "originalTitle": "Avengers: Doomsday",
     "imdbId": "tt21357150",
     "tmdbId": 1003596
   },
@@ -1020,7 +1020,7 @@
   },
   {
     "firstScreeningAt": "2026-12-29T14:50:00+01:00",
-    "id": "movie-kamenakovci",
+    "id": "movie-kamenakovci-2026",
     "title": "KAMEŇÁKOVCI",
     "releaseYear": "2026",
     "originalTitle": "Rock Bottom",
@@ -1646,16 +1646,21 @@
     "tmdbId": 1458914
   },
   {
-    "firstScreeningAt": "2026-12-27T16:10:00+01:00",
+    "firstScreeningAt": "2027-01-07T17:00:00.000Z",
+    "id": "movie-mysli-ako-rys",
+    "title": "Mysli ako rys"
+  },
+  {
+    "firstScreeningAt": "2026-12-09T18:00:00.000Z",
     "id": "movie-mysli-ako-rys-predpremiera-2026",
     "title": "Mysli ako rys | predpremiéra",
     "releaseYear": "2026",
     "originalTitle": "Think Like a Lynx"
   },
   {
-    "firstScreeningAt": "2026-12-09T18:00:00.000Z",
-    "id": "movie-mysli-ako-rys-predpremiera-2026",
-    "title": "Mysli ako rys | predpremiéra",
+    "firstScreeningAt": "2026-12-27T16:10:00+01:00",
+    "id": "movie-mysli-ako-rys-predpremiera-prazdniny-v-lumieri-2026",
+    "title": "Mysli ako rys | predpremiéra | Prázdniny v Lumieri",
     "releaseYear": "2026",
     "originalTitle": "Think Like a Lynx"
   },
