@@ -97,8 +97,8 @@
   },
   {
     "firstScreeningAt": "2026-12-18T16:00:00.000Z",
-    "id": "movie-angry-birds-vo-filme-3",
-    "title": "ANGRY BIRDS VO FILME 3",
+    "id": "movie-angry-birds-vo-filme-3-prazdniny-v-lumieri-2026",
+    "title": "Angry Birds vo filme 3 | Prázdniny v Lumièri",
     "releaseYear": "2026",
     "originalTitle": "The Angry Birds Movie 3",
     "imdbId": "tt32557122",
@@ -165,11 +165,17 @@
     "tmdbId": 920
   },
   {
+    "firstScreeningAt": "2027-01-06T19:00:00+01:00",
+    "id": "movie-avengers-zrod-doctora-dooma-2026",
+    "title": "Avengers: Zrod Doctora Dooma",
+    "releaseYear": "2026"
+  },
+  {
     "firstScreeningAt": "2026-12-16T18:15:00.000Z",
-    "id": "movie-avengers-zrod-doktora-dooma",
-    "title": "AVENGERS: ZROD DOKTORA DOOMA",
+    "id": "movie-avengers-zrod-doctora-dooma",
+    "title": "AVENGERS: ZROD DOCTORA DOOMA",
     "releaseYear": "2026",
-    "originalTitle": "Avengers: Doomsday",
+    "originalTitle": "Avengers: Zrod Doctora Dooma",
     "imdbId": "tt21357150",
     "tmdbId": 1003596
   },
@@ -1020,7 +1026,7 @@
   },
   {
     "firstScreeningAt": "2026-12-29T14:50:00+01:00",
-    "id": "movie-kamenakovci-2026",
+    "id": "movie-kamenakovci",
     "title": "KAMEŇÁKOVCI",
     "releaseYear": "2026",
     "originalTitle": "Rock Bottom",
@@ -1313,8 +1319,8 @@
   },
   {
     "firstScreeningAt": "2026-12-21T18:00:00+01:00",
-    "id": "movie-lutujeme-zatvorene-21-25-12-2026-prajeme-vam-krasne-sviatky",
-    "title": "Ľutujeme, zatvorené (21.- 25. 12. 2026) | Prajeme vám krásne sviatky!",
+    "id": "movie-lutujeme-zatvorene-31-1-1-1-prajeme-vam-stastny-novy-rok",
+    "title": "Ľutujeme, zatvorené (31. 1. - 1. 1.) | Prajeme vám šťastný nový rok!",
     "originalTitle": "Sorry, we are closed today"
   },
   {
@@ -1646,9 +1652,11 @@
     "tmdbId": 1458914
   },
   {
-    "firstScreeningAt": "2027-01-07T17:00:00.000Z",
-    "id": "movie-mysli-ako-rys",
-    "title": "Mysli ako rys"
+    "firstScreeningAt": "2026-12-27T16:10:00+01:00",
+    "id": "movie-mysli-ako-rys-predpremiera-2026",
+    "title": "Mysli ako rys | predpremiéra",
+    "releaseYear": "2026",
+    "originalTitle": "Think Like a Lynx"
   },
   {
     "firstScreeningAt": "2026-12-09T18:00:00.000Z",
